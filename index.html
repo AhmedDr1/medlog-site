@@ -149,6 +149,15 @@ form.wl button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .consent input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--ink)}
 .final .consent{margin-inline:auto}
 .consent a{text-decoration:underline}
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:32px}
+.trust div{border:1px solid var(--line);border-radius:22px;padding:24px}
+.trust svg{width:28px;height:28px;fill:none;stroke:var(--ink);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.trust h3{font-size:18px}
+.trust p{color:var(--mute);font-size:15px;margin-top:6px}
+@media(max-width:980px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.trust{grid-template-columns:minmax(0,1fr)}}
+.mbar{display:none}
+@media(max-width:600px){.mbar{display:block;position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:30;transform:translateY(140%);transition:transform .45s cubic-bezier(.2,.8,.2,1)}.mbar.on{transform:none}.mbar a{display:block;text-align:center;text-decoration:none;font-weight:600;font-size:16px;padding:16px;border-radius:99px;background:var(--inv);color:var(--invink);box-shadow:0 14px 30px -12px rgba(0,0,0,.45)}footer{padding-bottom:96px}}
 /* IMG */
 .soft{background:var(--soft)}
 .img{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
@@ -295,6 +304,16 @@ header,section{transition:opacity .18s}
   </div>
 </div></section>
 
+<section class="band" id="trust" style="padding-top:0"><div class="wrap">
+  <h2 class="rv" data-t="h2t" style="font-size:clamp(28px,3.6vw,40px)">Vertrauen ist eingebaut.</h2>
+  <div class="trust">
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><h3 data-t="tr1h">Ihre Daten gehören Ihnen</h3><p data-t="tr1p">Export jederzeit, Löschung auf Wunsch. Ihr Logbuch bleibt bei Ihnen, auch beim Klinikwechsel.</p></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><h3 data-t="tr2h">Gespeichert in der EU</h3><p data-t="tr2p">Ihre Daten liegen auf Servern in der Europäischen Union.</p></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><h3 data-t="tr3h">Datenschutz nach DSGVO</h3><p data-t="tr3p">Kein Tracking, keine Werbung, kein Verkauf von Daten. Patientendaten werden nicht benötigt.</p></div>
+    <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><h3 data-t="tr4h">Geprüfte Bestätigungen</h3><p data-t="tr4p">Oberärztinnen und Oberärzte werden über ihre Klinik-E-Mail verifiziert, bevor sie bestätigen.</p></div>
+  </div>
+</div></section>
+
 <section class="band soft" id="img"><div class="wrap">
   <div class="rv">
     <p class="eyebrow" data-t="e4">Im Ausland ausgebildet?</p>
@@ -314,7 +333,7 @@ header,section{transition:opacity .18s}
 </div></section>
 
 <section class="band dark final" id="join"><div class="wrap rv">
-  <h2 data-t="h2e">Jeder Eingriff zählt.<br>Fangen Sie heute an.</h2>
+  <h2 data-t="h2e">Jeder Eingriff zählt.<br>Seien Sie von Anfang an dabei.</h2>
   <p class="lead" data-t="lead5">Tragen Sie sich ein und erhalten Sie als Erste Zugang zu MedLog.</p>
   <form class="wl" id="f2" novalidate>
     <input type="email" id="email-final" autocomplete="email" placeholder="name@klinik.de" aria-label="E-Mail">
@@ -325,12 +344,13 @@ header,section{transition:opacity .18s}
 </div></section>
 
 <footer><div class="wrap"><span>© 2026 MedLog</span><span data-t="foot">Gemacht für Ärztinnen und Ärzte in Deutschland. Daten in der EU.</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html" data-t="dsl">Datenschutz</a></span></div></footer>
+<div class="mbar" id="mbar"><a href="#join" class="tap-fx" data-t="mbar">Auf die Warteliste</a></div>
 
 <script>
 {
 const T={
 de:{},
-en:{nav1:"How it works",nav2:"Portfolio",nav3:"For IMGs",nav4:"Sign-off",navcta:"Waitlist",tag:"Coming soon to iOS and Android",h1:"Every procedure counts.",lead:"Your medical career, fully documented. MedLog is your logbook for every procedure, for life and for every job application.",btn:"Join the waitlist",note:"Early access for the first doctors. No spam.",timer:"Logged in",e1:"Faster than a note in your coat pocket",h2a:"Right after the case. In seconds.",s1u:"tap",s1h:"Pick the procedure",s1p:"Search thousands of procedures across every specialty. Your most frequent ones are already on top.",s2u:"taps",s2h:"Set your role",s2p:"Primary surgeon, assistant or supervised. Date and hospital are prefilled.",s3u:"sec",s3h:"Done",s3p:"Saved offline, synced securely to servers in the EU. No patient data needed.",e2:"For life",h2b:"Your career, not a hospital's.",lead2:"Your logbook belongs to you. It follows you from residency to consultant, across every employer and every country.",t1:"Statistics by year, procedure and role",t2:"Every specialty, in German and English",t3:"Export your data, any time",cardsub:"procedures as primary surgeon since 2019",sample:"Sample data",pp1:"Procedure portfolio · General surgery",pth1:"Procedure",pth2:"Count",sig1:"Confirmed, head of department",sig2:"Date",e3:"For every application",h2c:"Your portfolio as a PDF. In one tap.",e5:"Verified, not just claimed",h2f:"Your supervisor confirms. In one tap.",lead6:"Send procedures to your supervising consultant for sign-off. They are verified once through their hospital email address, then confirm with one tap. Every verified entry shows who confirmed it.",t4:"Send one entry or a batch for sign-off",t5:"Name, role and date of sign-off shown in the PDF portfolio",rq1:"Consultant · General surgery · ✓ Hospital email verified",rq2:"Laparoscopic cholecystectomy",rq3:"Today, 07:42 · Primary",rq4:"Confirm",rq5:"✓ Confirmed",legend:"✓ verified by supervising consultant",lead3:"A clean, clear record of your experience, ready for job applications, interviews or the recognition process. Filter by period, hospital or specialty.",e4:"Trained abroad?",h2d:"Show what you can do.",lead4:"For doctors who trained outside Germany: record the experience you already have and present it clearly, in German and English.",i1h:"Log retrospectively",i1p:"Add procedures from your home country, with country, hospital and period.",i2h:"Export in two languages",i2p:"A German portfolio for your new hospital, an English one for everyone else.",i3h:"German terminology",i3p:"Procedure names in the language your head of department expects.",soonh:"Weiterbildung targets from the medical chambers",soonp:"Your progress against your state chamber's Richtzahlen, calculated automatically.",soonpill:"Coming soon",h2e:"Every procedure counts.<br>Start today.",lead5:"Sign up and be among the first to get access to MedLog.",note2:"We'll be in touch as soon as MedLog is ready.",foot:"Made for doctors in Germany. Data stored in the EU.",dsl:"Privacy",consent:'I agree that MedLog stores my email address to notify me about the launch. I can withdraw at any time. See the <a href="datenschutz.html">privacy policy</a>.',needc:"Please tick the consent box.",err:"Something went wrong. Please try again.",ok:"Thank you. You're on the list.",bad:"Please enter a valid email address.",ph:"name@hospital.com"}
+en:{nav1:"How it works",nav2:"Portfolio",nav3:"For IMGs",nav4:"Sign-off",navcta:"Waitlist",tag:"Coming soon to iOS and Android",h1:"Every procedure counts.",lead:"Your medical career, fully documented. MedLog is your logbook for every procedure, for life and for every job application.",btn:"Join the waitlist",note:"Early access for the first doctors. No spam.",timer:"Logged in",e1:"Faster than a note in your coat pocket",h2a:"Right after the case. In seconds.",s1u:"tap",s1h:"Pick the procedure",s1p:"Search thousands of procedures across every specialty. Your most frequent ones are already on top.",s2u:"taps",s2h:"Set your role",s2p:"Primary surgeon, assistant or supervised. Date and hospital are prefilled.",s3u:"sec",s3h:"Done",s3p:"Saved offline, synced securely to servers in the EU. No patient data needed.",e2:"For life",h2b:"Your career, not a hospital's.",lead2:"Your logbook belongs to you. It follows you from residency to consultant, across every employer and every country.",t1:"Statistics by year, procedure and role",t2:"Every specialty, in German and English",t3:"Export your data, any time",cardsub:"procedures as primary surgeon since 2019",sample:"Sample data",pp1:"Procedure portfolio · General surgery",pth1:"Procedure",pth2:"Count",sig1:"Confirmed, head of department",sig2:"Date",e3:"For every application",h2c:"Your portfolio as a PDF. In one tap.",e5:"Verified, not just claimed",h2f:"Your supervisor confirms. In one tap.",lead6:"Send procedures to your supervising consultant for sign-off. They are verified once through their hospital email address, then confirm with one tap. Every verified entry shows who confirmed it.",t4:"Send one entry or a batch for sign-off",t5:"Name, role and date of sign-off shown in the PDF portfolio",rq1:"Consultant · General surgery · ✓ Hospital email verified",rq2:"Laparoscopic cholecystectomy",rq3:"Today, 07:42 · Primary",rq4:"Confirm",rq5:"✓ Confirmed",legend:"✓ verified by supervising consultant",lead3:"A clean, clear record of your experience, ready for job applications, interviews or the recognition process. Filter by period, hospital or specialty.",e4:"Trained abroad?",h2d:"Show what you can do.",lead4:"For doctors who trained outside Germany: record the experience you already have and present it clearly, in German and English.",i1h:"Log retrospectively",i1p:"Add procedures from your home country, with country, hospital and period.",i2h:"Export in two languages",i2p:"A German portfolio for your new hospital, an English one for everyone else.",i3h:"German terminology",i3p:"Procedure names in the language your head of department expects.",soonh:"Weiterbildung targets from the medical chambers",soonp:"Your progress against your state chamber's Richtzahlen, calculated automatically.",soonpill:"Coming soon",h2t:"Trust is built in.",tr1h:"Your data belongs to you",tr1p:"Export any time, deletion on request. Your logbook stays with you, even when you change hospitals.",tr2h:"Stored in the EU",tr2p:"Your data is kept on servers in the European Union.",tr3h:"GDPR privacy",tr3p:"No tracking, no ads, no selling of data. No patient data needed.",tr4h:"Verified sign-offs",tr4p:"Supervising consultants are verified through their hospital email before they can confirm.",mbar:"Join the waitlist",h2e:"Every procedure counts.<br>Be there from day one.",lead5:"Sign up and be among the first to get access to MedLog.",note2:"We'll be in touch as soon as MedLog is ready.",foot:"Made for doctors in Germany. Data stored in the EU.",dsl:"Privacy",consent:'I agree that MedLog stores my email address to notify me about the launch. I can withdraw at any time. See the <a href="datenschutz.html">privacy policy</a>.',needc:"Please tick the consent box.",err:"Something went wrong. Please try again.",ok:"Thank you. You're on the list.",bad:"Please enter a valid email address.",ph:"name@hospital.com"}
 };
 T.de.ok="Danke. Sie stehen auf der Liste.";T.de.needc="Bitte bestätigen Sie die Einwilligung.";T.de.err="Das hat nicht geklappt. Bitte erneut versuchen.";T.de.bad="Bitte eine gültige E-Mail-Adresse eingeben.";T.de.ph="name@klinik.de";
 document.querySelectorAll('[data-t]').forEach(el=>{T.de[el.dataset.t]=el.innerHTML});
@@ -433,6 +453,9 @@ function run(){
 
 /* sign-off card flips to confirmed after it appears */
 new MutationObserver((m,o)=>{if($('req').classList.contains('in')){o.disconnect();setTimeout(()=>$('req').classList.add('done'),reduce?0:1600)}}).observe($('req'),{attributes:true});
+/* mobile waitlist bar: shows once the hero form is out of view, hides at the final form */
+{const mb=$('mbar'),vis={hero:true,join:false};const upd=()=>mb.classList.toggle('on',!vis.hero&&!vis.join);
+ if('IntersectionObserver' in window){const mio=new IntersectionObserver(es=>{es.forEach(e=>{vis[e.target.id==='f1'?'hero':'join']=e.isIntersecting});upd()});mio.observe($('f1'));mio.observe($('join'))}}
 /* scroll reveal */
 document.documentElement.classList.add('js');
 const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
