@@ -54,9 +54,7 @@ form.wl button:hover{transform:scale(1.03)}
 form.wl button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .note{font-size:13px;color:var(--mute);margin-top:12px;min-height:20px}
 .note.ok{color:var(--ink);font-weight:500}
-.dark form.wl input{background:#1c1c1e;border-color:#333;color:#f5f5f7}
-.dark form.wl button{background:#f5f5f7;color:#0b0b0c}
-.dark .note{color:#a1a1a6}.dark .note.ok{color:#f5f5f7}
+.dark form.wl input{background:var(--bg)}
 /* phone */
 .stage{display:grid;place-items:center;position:relative}
 .stage::before{content:"";position:absolute;width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--ink) 9%,transparent),transparent);}
@@ -105,21 +103,20 @@ form.wl button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .step .n small{font-size:20px;letter-spacing:-.02em;color:var(--mute);margin-left:4px}
 .step p{color:var(--mute);margin-top:8px}
 @media(max-width:820px){.steps{grid-template-columns:minmax(0,1fr)}}
-.dark{background:#000;color:#f5f5f7}
-.dark .lead,.dark .eyebrow{color:#a1a1a6}
+.dark{background:var(--soft)}
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
 @media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
 .ticks{list-style:none;padding:0;margin:32px 0 0;display:grid;gap:14px}
 .ticks li{display:flex;gap:12px;align-items:baseline}
 .ticks li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:currentColor;translate:0 -2px}
 /* stats card */
-.card{background:#1c1c1e;border-radius:28px;padding:28px;color:#f5f5f7}
+.card{background:var(--bg);border-radius:28px;padding:28px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 24px 48px -28px rgba(0,0,0,.18)}
 .card .big{font-size:clamp(48px,6vw,72px);font-weight:800;letter-spacing:-.05em;line-height:1}
-.card .sub{color:#a1a1a6;font-size:14px;margin-top:6px}
+.card .sub{color:var(--mute);font-size:14px;margin-top:6px}
 .bars{display:grid;gap:12px;margin-top:28px}
-.bar{display:grid;grid-template-columns:3.2em minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:14px;color:#a1a1a6}
-.bar s{display:block;height:12px;border-radius:6px;background:#f5f5f7;width:var(--w);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
-.bar em{font-style:normal;color:#f5f5f7;text-align:right;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:3.2em minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:14px;color:var(--mute)}
+.bar s{display:block;height:12px;border-radius:6px;background:var(--ink);width:var(--w);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.bar em{font-style:normal;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
 .sample{font-size:13px;color:#8e8e93;margin-top:18px}
 /* pdf sheet */
 .paper{background:#fff;color:#0b0b0c;border-radius:6px;padding:clamp(22px,3vw,36px);box-shadow:0 1px 0 var(--line),0 30px 60px -30px rgba(0,0,0,.35);rotate:-2deg;max-width:460px;justify-self:center;width:100%;font-size:12px;transition:rotate .6s}
@@ -149,7 +146,7 @@ form.wl button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .legend{font-size:11px;color:#6e6e73;margin-top:10px}
 .consent{display:flex;gap:10px;align-items:flex-start;max-width:480px;margin-top:14px;font-size:13px;line-height:1.45;color:var(--mute);cursor:pointer;text-align:left}
 .consent input{width:18px;height:18px;margin:1px 0 0;flex:none;accent-color:var(--ink)}
-.dark .consent{color:#a1a1a6;margin-inline:auto}.dark .consent input{accent-color:#f5f5f7}
+.final .consent{margin-inline:auto}
 .consent a{text-decoration:underline}
 /* IMG */
 .soft{background:var(--soft)}
@@ -164,11 +161,33 @@ form.wl button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .final form.wl{margin-inline:auto;justify-content:center}
 footer{padding:36px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+/* tactile motion */
+.tap-fx{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .3s,background .3s,color .3s;-webkit-tap-highlight-color:transparent}
+.tap-fx:hover{transform:translateY(-1px);box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
+.tap-fx:active{transform:scale(.95);transition-duration:.08s;box-shadow:none}
+.rip{position:absolute;border-radius:50%;pointer-events:none;background:currentColor;opacity:.25;transform:scale(0);animation:rip .6s ease-out forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+form.wl button.sent{animation:pop .5s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{40%{transform:scale(1.08)}}
+form.wl.shake{animation:shake .4s}
+@keyframes shake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.note{transition:opacity .3s}
+.note.flash{animation:fade .4s}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1.5px;background:var(--ink);transform:scaleX(0);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.links a:hover::after{transform:scaleX(1)}
+.lang button{transition:background .3s,color .3s,transform .2s}
+.lang button:active{transform:scale(.92)}
+.step,.img div,.req{transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.step:hover,.img div:hover{transform:translateY(-4px);box-shadow:0 18px 40px -24px rgba(0,0,0,.25)}
+body.swap main,body.swap header,body.swap section{opacity:.35}
+header,section{transition:opacity .18s}
 /* reveal motion */
 .js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
 .js .rv.in{opacity:1;transform:none}
 .js .bars:not(.in) s{transform:scaleX(0)}
-@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.js .bars:not(.in) s{transform:none}*{scroll-behavior:auto!important;animation:none!important}}
+@media(prefers-reduced-motion:reduce){.tap-fx,.tap-fx:hover,.tap-fx:active,.step:hover,.img div:hover{transform:none!important}.rip{display:none}.js .rv{opacity:1;transform:none;transition:none}.js .bars:not(.in) s{transform:none}*{scroll-behavior:auto!important;animation:none!important}}
 </style>
 </head>
 <body>
@@ -342,7 +361,11 @@ function setLang(l){
   try{localStorage.setItem('medlog-lang',l)}catch(e){}
   resetPhone();
 }
-$('lang-de').onclick=()=>setLang('de');$('lang-en').onclick=()=>setLang('en');
+const swap=l=>{if(l===lang)return;document.body.classList.add('swap');setTimeout(()=>{setLang(l);document.body.classList.remove('swap')},170)};
+$('lang-de').onclick=()=>swap('de');$('lang-en').onclick=()=>swap('en');
+/* ripple on every button */
+document.querySelectorAll('form.wl button,.navcta,.lang button').forEach(b=>b.classList.add('tap-fx'));
+document.addEventListener('pointerdown',e=>{const b=e.target.closest('.tap-fx');if(!b||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const r=b.getBoundingClientRect(),d=Math.max(r.width,r.height)*2.2,s=document.createElement('span');s.className='rip';s.style.cssText=`width:${d}px;height:${d}px;left:${e.clientX-r.left-d/2}px;top:${e.clientY-r.top-d/2}px`;b.appendChild(s);setTimeout(()=>s.remove(),650)});
 
 /* waitlist: saved to Supabase (EU, Ireland) when configured; demo mode otherwise */
 const SUPABASE_URL='https://kelsflzkjwdzbbzdvcby.supabase.co';
@@ -351,7 +374,7 @@ const LIVE=!/claude/.test(location.hostname); /* inside the Claude preview, outs
 function wire(f,n){
   $(f).addEventListener('submit',async e=>{
     e.preventDefault();const form=$(f),inp=form.querySelector('input[type=email]'),btn=form.querySelector('button');const v=inp.value.trim().toLowerCase();const note=$(n);const c=$(f==='f1'?'c1':'c2');
-    const say=(k,ok)=>{note.textContent=T[lang][k];note.classList.toggle('ok',!!ok)};
+    const say=(k,ok)=>{note.textContent=T[lang][k];note.classList.toggle('ok',!!ok);note.classList.remove('flash');void note.offsetWidth;note.classList.add('flash');if(!ok){form.classList.remove('shake');void form.offsetWidth;form.classList.add('shake')}else{btn.classList.remove('sent');void btn.offsetWidth;btn.classList.add('sent')}};
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){say('bad');inp.focus();return}
     if(!c.checked){say('needc');c.focus();return}
     btn.disabled=true;
