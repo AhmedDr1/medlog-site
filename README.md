@@ -1,3 +1,3 @@
-# MedLog website
+# Casedeck website
 
-Landing page and waitlist for MedLog, served by GitHub Pages. Sign-ups go to Supabase (EU), insert-only.
+Landing page and waitlist for Casedeck, served by GitHub Pages. Sign-ups go to Supabase (EU), insert-only.
