@@ -24,13 +24,31 @@
       }
     </style>
   <link rel="icon" href="/medlog-site/app/favicon.ico"/><link rel="preload" href="/medlog-site/app/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css" as="style">
-<link rel="stylesheet" href="/medlog-site/app/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css"></head>
+<link rel="stylesheet" href="/medlog-site/app/_expo/static/css/native-tabs.module-78b0f59737571f455720970791a36bdd.css"><script>
+/* Preview only: if this page came from the browser cache and a newer build is online, load the new one (once). */
+window.addEventListener('load', function () {
+  try {
+    var mine = (document.documentElement.innerHTML.match(/entry-[0-9a-f]+\.js/) || [])[0];
+    fetch(location.pathname.replace(/[^/]*$/, '') + '?v=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.text(); })
+      .then(function (html) {
+        var live = (html.match(/entry-[0-9a-f]+\.js/) || [])[0];
+        if (live && mine && live !== mine && sessionStorage.getItem('cd-reloaded') !== live) {
+          sessionStorage.setItem('cd-reloaded', live);
+          location.reload();
+        }
+      })
+      .catch(function () {});
+  } catch (e) {}
+});
+</script>
+</head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/medlog-site/app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/medlog-site/app/_expo/static/js/web/__common-011ee7f9cf8cb1fa8fddc8973f222421.js" defer></script><script src="/medlog-site/app/_expo/static/js/web/entry-10741b425278b9af063e648915c8e30f.js" defer></script>
+  <script src="/medlog-site/app/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/medlog-site/app/_expo/static/js/web/__common-011ee7f9cf8cb1fa8fddc8973f222421.js" defer></script><script src="/medlog-site/app/_expo/static/js/web/entry-8f50394b4f2ff644947f0031770aef90.js" defer></script>
 </body>
 </html>
