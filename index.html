@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>Casedeck · Ihr ärztliches Logbuch</title>
 <meta name="claude:search" content="Landing page for Casedeck, a lifelong procedure logbook app for doctors, in German with an English toggle. Visitors read about logging procedures in seconds, statistics, supervisor sign-off, a PDF portfolio for job applications and a section for internationally trained doctors, then join a waitlist by email. Black and white minimalist product page with an animated phone mockup, like an Apple or Uber product site.">
 <style>
@@ -33,8 +36,7 @@ nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 78%,
 nav .wrap{display:flex;align-items:center;gap:20px;height:60px;padding-inline:max(5vw,16px);max-width:none}
 .logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;letter-spacing:-.02em;text-decoration:none}
 .lw{display:flex;flex-direction:column;line-height:1.1}.lw small{font-size:11px;font-weight:500;letter-spacing:0;color:var(--mute);margin-top:2px}
-.logo i{width:26px;height:26px;border-radius:8px;background:var(--inv);display:grid;place-items:center}
-.logo i::after{content:"";width:10px;height:10px;border:2.5px solid var(--invink);border-radius:50%}
+.logo img{width:28px;height:28px;display:block}
 .links{display:flex;gap:26px;margin-left:auto;font-size:14px;color:var(--mute)}
 .links a{text-decoration:none}.links a:hover{color:var(--ink)}
 .lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px}
@@ -203,7 +205,7 @@ header,section{transition:opacity .18s}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="logo" href="#top"><i></i><span class="lw">Casedeck<small data-t="tagline">Jeder Fall. Bestätigt.</small></span></a>
+  <a class="logo" href="#top"><img src="logo.svg" alt="" width="28" height="28"><span class="lw">Casedeck<small data-t="tagline">Jeder Fall. Bestätigt.</small></span></a>
   <div class="links"><a href="#how" data-t="nav1">So funktioniert's</a><a href="#portfolio" data-t="nav2">Portfolio</a><a href="#signoff" data-t="nav4">Bestätigung</a><a href="#img" data-t="nav3">Für IMGs</a></div>
   <div class="lang" role="group" aria-label="Sprache / Language"><button id="lang-de" aria-pressed="true">DE</button><button id="lang-en" aria-pressed="false">EN</button></div>
   <a class="navcta" href="#join" data-t="navcta">Warteliste</a>
