@@ -7,14 +7,19 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<title>CaseDeck · Ihr ärztliches Logbuch</title>
-<meta name="description" content="CaseDeck ist das persönliche Logbuch für Ärztinnen und Ärzte: Eingriffe in Sekunden erfassen, von der Oberärztin oder dem Oberarzt bestätigen lassen und als PDF-Portfolio exportieren. Start in Hamburg.">
+<title>CaseDeck – Logbuch und Richtzahlen für die Weiterbildung</title>
+<meta name="description" content="Eingriffe in Sekunden erfassen, Richtzahlen automatisch zählen, von der Oberärztin oder dem Oberarzt bestätigen lassen. Ihr ärztliches Logbuch, ein Leben lang. Start in Hamburg.">
 <link rel="canonical" href="https://casedeck.eu/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://casedeck.eu/">
-<meta property="og:title" content="CaseDeck · Jeder Fall. Bestätigt.">
-<meta property="og:description" content="Ihr persönlicher Karrierenachweis: jeder Eingriff dokumentiert, auf Wunsch bestätigt und dauerhaft in Ihrer Hand.">
-<meta property="og:image" content="https://casedeck.eu/favicon-192.png">
+<meta property="og:title" content="CaseDeck – Ihr Logbuch für die Weiterbildung">
+<meta property="og:description" content="Eingriffe in Sekunden erfassen, Richtzahlen automatisch zählen, vom Oberarzt bestätigen lassen. Start in Hamburg.">
+<meta property="og:image" content="https://casedeck.eu/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="CaseDeck: Nie wieder Eingriffe nachzählen.">
+<meta property="og:site_name" content="CaseDeck">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="de_DE">
 <meta name="claude:search" content="Landing page for CaseDeck, a lifelong procedure logbook app for doctors, in German with an English toggle. Visitors read about logging procedures in seconds, statistics, supervisor sign-off, a PDF portfolio for job applications and a section for internationally trained doctors, then join a waitlist by email. Black and white minimalist product page with an animated phone mockup, like an Apple or Uber product site.">
 <style>
@@ -34,7 +39,7 @@ a{color:inherit}
 .band{padding-block:clamp(56px,9vw,128px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
 h1,h2,h3{margin:0;letter-spacing:-.035em;line-height:1.04;text-wrap:balance;font-weight:800}
-h1{font-size:clamp(44px,7.2vw,88px)}
+h1{font-size:clamp(40px,7.2vw,88px)}
 h2{font-size:clamp(34px,5vw,60px)}
 h3{font-size:22px;letter-spacing:-.02em;line-height:1.2;font-weight:700}
 p{margin:0}
@@ -187,6 +192,50 @@ form.wl button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .final form.wl{margin-inline:auto;justify-content:center}
 footer{padding:36px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+/* Richtzahlen card */
+.rz{background:var(--bg);border-radius:28px;padding:clamp(22px,3vw,32px);box-shadow:0 1px 2px rgba(0,0,0,.04),0 24px 48px -28px rgba(0,0,0,.18);max-width:460px;width:100%;justify-self:center}
+.rz-h{margin-bottom:20px}.rz-h b{display:block;font-size:18px;letter-spacing:-.02em}.rz-h small{color:var(--mute);font-size:14px}
+.rz-r{margin-top:16px}
+.rz-l{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:8px}
+.rz-l em{font-style:normal;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rz-l em.done{color:var(--okink);background:var(--okbg);border-radius:99px;padding:1px 9px;font-size:13px}
+.rz-r i{display:block;height:10px;border-radius:5px;background:var(--line);position:relative;overflow:hidden}
+.rz-r i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--p);border-radius:5px;background:var(--acc);transform-origin:left;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.js .rz:not(.in) .rz-r i::after{transform:scaleX(0)}
+/* doctors line */
+.byline{text-align:center;font-size:clamp(28px,3.6vw,40px);font-weight:800;letter-spacing:-.035em;line-height:1.1}
+/* FAQ */
+.narrow{max-width:780px}
+.faq{margin-top:28px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:600;font-size:18px;letter-spacing:-.01em;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;translate:0 -50%;font-size:24px;font-weight:300;color:var(--mute);transition:rotate .25s}
+.faq details[open] summary::after{rotate:45deg}
+.faq summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.faq details p{color:var(--mute);padding:0 0 22px;max-width:40em}
+[hidden]{display:none!important}
+/* thank-you + share */
+.thx{margin-top:24px;max-width:480px;background:var(--soft);border-radius:24px;padding:24px;text-align:left}
+.dark .thx{background:var(--bg)}
+.final .thx{margin-inline:auto}
+.thx-h{font-size:20px;font-weight:700;letter-spacing:-.02em;display:flex;gap:10px;align-items:center}
+.thx-h::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--okbg);color:var(--okink);display:grid;place-items:center;font-size:15px}
+.thx>p{color:var(--mute);margin-top:8px}
+.thx>p.thx-h{color:var(--ink);margin-top:0;line-height:1.25}
+.thx .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.thx .wa,.thx .cp{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:16px;font-weight:600;padding:14px 22px;border-radius:99px;text-decoration:none;cursor:pointer;min-height:50px;border:0}
+.thx .wa{background:#1f8f4e;color:#fff;flex:1 1 220px}
+.thx .wa svg{width:20px;height:20px;fill:currentColor}
+.thx .cp{background:transparent;color:var(--ink);text-decoration:underline;text-underline-offset:3px;padding:10px 6px;font-weight:500;font-size:15px}
+.prof{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);display:grid;gap:10px}
+.prof>b{font-size:15px}.prof>b small{font-weight:400;color:var(--mute)}
+.prof select{font:inherit;font-size:16px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;width:100%}
+.prof button{font:inherit;font-size:15px;font-weight:600;padding:12px 18px;border-radius:99px;border:1px solid var(--acc);background:transparent;color:var(--acc);cursor:pointer;min-height:46px}
+.prof .pn{font-size:13px;color:var(--mute);min-height:18px}
+/* compact steps + fewer cards on phones */
+@media(max-width:820px){.steps{gap:10px;margin-top:32px}.step{display:grid;grid-template-columns:64px minmax(0,1fr);column-gap:14px;padding:18px 20px;border-radius:22px;align-items:start}.step .n{font-size:36px;margin:0;grid-row:span 2}.step .n small{display:block;font-size:13px;margin:4px 0 0}.step h3{font-size:18px}.step p{margin-top:4px;font-size:15px}}
+@media(max-width:600px){.stats{display:none}}
 /* tactile motion */
 .tap-fx{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.3,1.6,.5,1),box-shadow .3s,background .3s,color .3s;-webkit-tap-highlight-color:transparent}
 .tap-fx:hover{transform:translateY(-1px);box-shadow:0 10px 24px -12px rgba(0,0,0,.35)}
@@ -219,23 +268,23 @@ header,section{transition:opacity .18s}
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#top"><img src="logo.svg" alt="CaseDeck Logo" width="28" height="28"><span class="lw">CaseDeck<small data-t="tagline">Jeder Fall. Bestätigt.</small></span></a>
-  <div class="links"><a href="#how" data-t="nav1">So funktioniert's</a><a href="#portfolio" data-t="nav2">Portfolio</a><a href="#signoff" data-t="nav4">Bestätigung</a><a href="#img" data-t="nav3">Für IMGs</a></div>
+  <div class="links"><a href="#how" data-t="nav1">So funktioniert's</a><a href="#portfolio" data-t="nav2">Portfolio</a><a href="#signoff" data-t="nav4">Bestätigung</a><a href="#img" data-t="nav3">Für IMGs</a><a href="#faq" data-t="nav5">FAQ</a></div>
   <div class="lang" role="group" aria-label="Sprache / Language"><button id="lang-de" aria-pressed="true">DE</button><button id="lang-en" aria-pressed="false">EN</button></div>
   <a class="navcta" href="#join" data-t="navcta">Warteliste</a>
 </div></nav>
 
 <header class="band" id="top"><div class="wrap hero">
   <div>
-    <div class="tag" data-t="tag">Bald für iOS und Android · Start in Hamburg</div>
-    <h1 data-t="h1">Jeder Eingriff zählt.</h1>
-    <p class="lead" data-t="lead">Ihr ärztlicher Werdegang, lückenlos dokumentiert. CaseDeck ist Ihr persönlicher Karrierenachweis – jeder Eingriff dokumentiert, auf Wunsch bestätigt und dauerhaft in Ihrer Hand.</p>
+    <div class="tag" data-t="tag">Für Ihre Weiterbildung · Start in Hamburg</div>
+    <h1 data-t="h1">Nie wieder Eingriffe nachzählen.</h1>
+    <p class="lead" data-t="lead">Eingriff in 5 Sekunden erfassen, Richtzahlen automatisch zählen, vom Oberarzt bestätigen lassen. Ihr Logbuch gehört Ihnen – bei jedem Klinikwechsel, ein Leben lang.</p>
     <p class="elog" data-t="elog">Ergänzt das offizielle eLogbuch Ihrer Ärztekammer, ersetzt es nicht.</p>
     <form class="wl" id="f1" novalidate>
       <input type="email" id="email-hero" autocomplete="email" placeholder="ihre.email@beispiel.de" aria-label="E-Mail">
-      <button type="submit" data-t="btn">Auf die Warteliste</button>
+      <button type="submit" data-t="btn">Frühzugang sichern</button>
     </form>
     <label class="consent" for="c1"><input type="checkbox" id="c1"><span data-t="consent">Ich willige ein, dass CaseDeck meine E-Mail-Adresse speichert, um mich über den Start zu informieren. Widerruf jederzeit möglich. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
-    <p class="note" id="n1" data-t="note">Frühzugang für die ersten Ärztinnen und Ärzte. Kein Spam.</p>
+    <p class="note" id="n1" data-t="note">Bald für iOS und Android. Gründungsmitglieder erhalten Preisvorteile in den ersten 3 Monaten.</p>
   </div>
   <div class="stage rv">
     <div class="phone" aria-hidden="true"><div class="scr">
@@ -261,6 +310,22 @@ header,section{transition:opacity .18s}
   </div>
 </div></header>
 
+<section class="band soft" id="richtzahlen"><div class="wrap split">
+  <div class="rv">
+    <p class="eyebrow" data-t="rze">Start mit der Ärztekammer Hamburg</p>
+    <h2 data-t="rzh">Ihre Richtzahlen. Immer im Blick.</h2>
+    <p class="lead" data-t="rzp">CaseDeck zählt jeden Eingriff automatisch gegen die Richtzahlen Ihrer Weiterbildung. Sie sehen jederzeit, was noch fehlt, nicht erst vor der Facharztanmeldung.</p>
+    <p class="lead" data-t="rzp2">Weitere Landesärztekammern folgen. CaseDeck ist ein unabhängiges Angebot.</p>
+  </div>
+  <div class="rz rv" aria-hidden="true">
+    <div class="rz-h"><b data-t="rzc">Weiterbildung Allgemeinchirurgie</b><small>Ärztekammer Hamburg</small></div>
+    <div class="rz-r"><div class="rz-l"><span data-t="rz1">Laparoskopische Cholezystektomie</span><em>34 / 50</em></div><i style="--p:68%"></i></div>
+    <div class="rz-r"><div class="rz-l"><span data-t="rz2">Hernienchirurgie</span><em class="done" data-t="rzok">✓ Erreicht</em></div><i style="--p:100%"></i></div>
+    <div class="rz-r"><div class="rz-l"><span data-t="rz3">Appendektomie</span><em>22 / 30</em></div><i style="--p:73%"></i></div>
+    <p class="sample" data-t="sample">Beispieldaten</p>
+  </div>
+</div></section>
+
 <section class="band" id="how"><div class="wrap">
   <div class="rv"><p class="eyebrow" data-t="e1">Schneller als ein Zettel in der Kitteltasche</p>
   <h2 data-t="h2a">Direkt nach dem Eingriff. In Sekunden.</h2></div>
@@ -279,10 +344,10 @@ header,section{transition:opacity .18s}
     <ul class="ticks">
       <li data-t="t1">Statistiken nach Jahr, Eingriff und Rolle</li>
       <li data-t="t2">Alle Fachrichtungen, Deutsch und Englisch</li>
-      <li data-t="t3">Ihre Daten exportierbar, jederzeit</li>
+      <li data-t="t3">Export als PDF und Excel, jederzeit</li>
     </ul>
   </div>
-  <div class="card rv">
+  <div class="card stats rv">
     <div class="big">1.284</div>
     <div class="sub" data-t="cardsub">Eingriffe als Operateur seit 2019</div>
     <div class="bars" id="bars"></div>
@@ -300,7 +365,7 @@ header,section{transition:opacity .18s}
   <div class="rv">
     <p class="eyebrow" data-t="e3">Für jede Bewerbung</p>
     <h2 data-t="h2c">Ihr Portfolio als PDF. Mit einem Tipp.</h2>
-    <p class="lead" data-t="lead3">Ein sauberes, übersichtliches Dokument Ihrer Erfahrung, bereit für Bewerbung, Chefarztgespräch oder als ergänzende Übersicht im Anerkennungsverfahren. Gefiltert nach Zeitraum, Klinik oder Fachgebiet.</p>
+    <p class="lead" data-t="lead3">Ein sauberes, übersichtliches Dokument Ihrer Erfahrung, bereit für Bewerbung, Chefarztgespräch oder als ergänzende Übersicht im Anerkennungsverfahren. Gefiltert nach Zeitraum, Klinik oder Fachgebiet. Alle Einträge zusätzlich als Excel-Datei, die sich auch in Google Sheets öffnen lässt.</p>
   </div>
 </div></section>
 
@@ -323,7 +388,7 @@ header,section{transition:opacity .18s}
 </div></section>
 
 <section class="band" id="trust" style="padding-top:0"><div class="wrap">
-  <p class="eyebrow rv" data-t="e6">Von Ärzten für Ärzte.</p>
+  <p class="eyebrow rv" data-t="e6">Ihre Daten, Ihre Kontrolle.</p>
   <h2 class="rv" data-t="h2t" style="font-size:clamp(28px,3.6vw,40px)">Vertrauen ist eingebaut.</h2>
   <div class="trust">
     <div class="rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg><h3 data-t="tr1h">Ihre Daten gehören Ihnen</h3><p data-t="tr1p">Export jederzeit, Löschung auf Wunsch. Ihr Logbuch bleibt bei Ihnen, auch beim Klinikwechsel.</p></div>
@@ -346,32 +411,45 @@ header,section{transition:opacity .18s}
   </div>
 </div></section>
 
-<section class="band"><div class="wrap soon rv">
-  <div><h3 data-t="soonh">Start mit den Richtzahlen der Ärztekammer Hamburg</h3><p class="lead" style="margin-top:8px" data-t="soonp">Ihr Fortschritt gegenüber den Richtzahlen Ihrer Weiterbildung in Hamburg, automatisch berechnet. Weitere Landesärztekammern folgen. CaseDeck ist ein unabhängiges Angebot.</p></div>
-  <span class="pill" data-t="soonpill">Ab Start</span>
+
+<section class="band" id="founder" style="padding-bottom:0"><div class="wrap rv">
+  <p class="byline" data-t="fby">Von Ärzten für Ärzte.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="wrap narrow">
+  <h2 class="rv" data-t="faqh" style="font-size:clamp(28px,3.6vw,40px)">Häufige Fragen</h2>
+  <div class="faq rv">
+    <details><summary data-t="q1">Ersetzt CaseDeck das eLogbuch der Ärztekammer?</summary><p data-t="a1">Nein. Das eLogbuch bleibt der offizielle Nachweis. CaseDeck ist Ihr tägliches Werkzeug: schnell erfassen, Richtzahlen im Blick und am Ende alles griffbereit für das eLogbuch.</p></details>
+    <details><summary data-t="q2">Was kostet CaseDeck?</summary><p data-t="a2">Der Preis folgt. CaseDeck wird ein faires Abo mit kostenlosem Testzeitraum. Gründungsmitglieder auf der Warteliste erhalten Preisvorteile in den ersten 3 Monaten.</p></details>
+    <details><summary data-t="q3">Es gibt doch kostenlose Apps. Warum CaseDeck?</summary><p data-t="a3">Manche Logbuch-Apps werden über Kliniken finanziert. CaseDeck finanziert sich allein über Ihr Abo: keine Werbung, kein Verkauf von Daten, keine Abhängigkeit von Ihrem Arbeitgeber. Ihr Logbuch gehört Ihnen, egal wo Sie arbeiten.</p></details>
+    <details><summary data-t="q4">Kann ich meine Daten nach Excel exportieren?</summary><p data-t="a4">Ja. Neben dem PDF-Portfolio können Sie alle Einträge als Excel-Datei exportieren. Die Datei öffnet sich auch in Google Sheets oder Numbers.</p></details>
+    <details><summary data-t="q5">Werden Patientendaten gespeichert?</summary><p data-t="a5">Nein. Pro Eingriff speichern Sie nur Datum, Eingriff und Ihre Rolle. Eine optionale OP-Nummer wird verschlüsselt auf Ihrem Gerät gespeichert. Wir können sie nicht lesen.</p></details>
+    <details><summary data-t="q6">Ich arbeite nicht in Hamburg. Lohnt sich das?</summary><p data-t="a6">Ja. Erfassen, Bestätigen und PDF-Portfolio funktionieren überall. Die Richtzahlen weiterer Kammern folgen, und wir melden uns, sobald Ihre Kammer dabei ist.</p></details>
+  </div>
 </div></section>
 
 <section class="band dark final" id="join"><div class="wrap rv">
   <h2 data-t="h2e">Jeder Eingriff zählt.<br>Seien Sie von Anfang an dabei.</h2>
-  <p class="lead" data-t="lead5">Tragen Sie sich ein und erhalten Sie als Erste Zugang zu CaseDeck.</p>
+  <p class="lead" data-t="lead5">Tragen Sie sich ein und erhalten Sie als Erste Zugang zu CaseDeck. Gründungsmitglieder erhalten Preisvorteile in den ersten 3 Monaten.</p>
   <form class="wl" id="f2" novalidate>
     <input type="email" id="email-final" autocomplete="email" placeholder="ihre.email@beispiel.de" aria-label="E-Mail">
-    <button type="submit" data-t="btn">Auf die Warteliste</button>
+    <button type="submit" data-t="btn">Frühzugang sichern</button>
   </form>
   <label class="consent" for="c2"><input type="checkbox" id="c2"><span data-t="consent">Ich willige ein, dass CaseDeck meine E-Mail-Adresse speichert, um mich über den Start zu informieren. Widerruf jederzeit möglich. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</span></label>
     <p class="note" id="n2" data-t="note2">Wir melden uns, sobald CaseDeck bereit ist.</p>
 </div></section>
 
 <footer><div class="wrap"><span>© 2026 CaseDeck</span><span data-t="foot">Von Ärzten für Ärzte. Daten in der EU.</span><span><a href="impressum.html">Impressum</a> · <a href="datenschutz.html" data-t="dsl">Datenschutz</a></span></div></footer>
-<div class="mbar" id="mbar"><a href="#join" class="tap-fx" data-t="mbar">Auf die Warteliste</a></div>
+<div class="mbar" id="mbar"><a href="#join" class="tap-fx" data-t="mbar">Frühzugang sichern</a></div>
 
 <script>
 {
 const T={
 de:{},
-en:{tagline:"Every case. Signed off.",nav1:"How it works",nav2:"Portfolio",nav3:"For IMGs",nav4:"Sign-off",navcta:"Waitlist",tag:"Coming soon to iOS and Android · Launching in Hamburg",h1:"Every procedure counts.",lead:"Your medical career, fully documented. CaseDeck is your personal career record – every procedure documented, confirmed on request and always in your hands.",elog:"Complements your medical chamber's official eLogbuch, does not replace it.",btn:"Join the waitlist",note:"Early access for the first doctors. No spam.",timer:"Logged in",e1:"Faster than a note in your coat pocket",h2a:"Right after the case. In seconds.",s1u:"tap",s1h:"Pick the procedure",s1p:"Search thousands of procedures across every specialty. Your most frequent ones are already on top.",s2u:"taps",s2h:"Set your role",s2p:"Primary surgeon, assistant or supervised. Date and hospital are prefilled.",s3u:"sec",s3h:"Done",s3p:"Saved offline, synced securely to servers in the EU. No patient data needed.",e2:"For life",h2b:"Your career, not a hospital's.",lead2:"Your logbook belongs to you. It follows you from residency to consultant, across every employer and every country.",t1:"Statistics by year, procedure and role",t2:"Every specialty, in German and English",t3:"Export your data, any time",cardsub:"procedures as primary surgeon since 2019",sample:"Sample data",pp1:"Procedure portfolio · General surgery",pth1:"Procedure",pth2:"Count",sig1:"Confirmed, consultant",sig2:"Date",e3:"For every application",h2c:"Your portfolio as a PDF. In one tap.",e5:"Verified, not just claimed",h2f:"Your supervisor confirms. In one tap.",lead6:"Send procedures to your supervising consultant for sign-off. They are verified once through their hospital email address, then confirm with one tap. Every confirmed entry shows who confirmed it.",t4:"Send one entry or a batch for sign-off",t5:"Name, role and date of sign-off shown in the PDF portfolio",t6:"Complements the official eLogbuch, does not replace it",rq1:"Consultant · General surgery · ✓ Hospital email verified",rq2:"Laparoscopic cholecystectomy",rq3:"Today, 07:42 · Primary",rq4:"Confirm",rq5:"✓ Confirmed",legend:"✓ verified by supervising consultant",lead3:"A clean, clear record of your experience, ready for job applications, interviews or as a supporting overview in the recognition process. Filter by period, hospital or specialty.",e4:"Trained abroad?",h2d:"Show what you can do.",lead4:"For doctors who trained outside Germany: record the experience you already have and present it clearly, in German and English.",i1h:"Import past experience",i1p:"Upload your old logbook as Excel. Or just enter totals.",i1s:"PDF and photo coming soon",i2h:"Export in two languages",i2p:"A German portfolio for your new hospital, an English one for everyone else.",i3h:"German terminology",i3p:"Procedure names in the language your head of department expects.",soonh:"Starting with the Hamburg medical chamber's Richtzahlen",soonp:"Your progress against the Richtzahlen for your Weiterbildung in Hamburg, calculated automatically. More state chambers to follow. CaseDeck is an independent service.",soonpill:"From launch",e6:"By doctors, for doctors.",h2t:"Trust is built in.",tr1h:"Your data belongs to you",tr1p:"Export any time, deletion on request. Your logbook stays with you, even when you change hospitals.",tr2h:"Stored in the EU",tr2p:"Your logbook is kept on servers in the European Union.",tr3h:"GDPR privacy",tr3p:"No tracking, no ads, no selling of data. No patient data needed.",tr4h:"Verified sign-offs",tr4p:"Sign-offs are only possible from verified hospital email addresses.",mbar:"Join the waitlist",h2e:"Every procedure counts.<br>Be there from day one.",lead5:"Sign up and be among the first to get access to CaseDeck.",note2:"We'll be in touch as soon as CaseDeck is ready.",foot:"By doctors, for doctors. Data stored in the EU.",dsl:"Privacy",consent:'I agree that CaseDeck stores my email address to notify me about the launch. I can withdraw at any time. See the <a href="datenschutz.html">privacy policy</a>.',needc:"Please tick the consent box.",err:"Something went wrong. Please try again.",ok:"Thank you. You're on the list.",bad:"Please enter a valid email address.",ph:"your.email@example.com"}
+en:{nav5:"FAQ",rze:"Starting with the Hamburg medical chamber",rzh:"Your Richtzahlen. Always in view.",rzp:"CaseDeck counts every procedure against the Richtzahlen of your Weiterbildung automatically. You always see what is still missing, not just before you apply for your specialist exam.",rzp2:"More state chambers to follow. CaseDeck is an independent service.",rzc:"Weiterbildung General surgery",rz1:"Laparoscopic cholecystectomy",rz2:"Hernia surgery",rz3:"Appendectomy",rzok:"✓ Reached",fby:"By doctors, for doctors.",faqh:"Frequently asked questions",q1:"Does CaseDeck replace the medical chamber's eLogbuch?",a1:"No. The eLogbuch stays the official record. CaseDeck is your everyday tool: log fast, keep your Richtzahlen in view and have everything ready for the eLogbuch at the end.",q2:"What does CaseDeck cost?",a2:"Pricing to follow. CaseDeck will be a fair subscription with a free trial. Founding members on the waitlist get a price advantage for the first 3 months.",q3:"There are free apps. Why CaseDeck?",a3:"Some logbook apps are funded by hospitals. CaseDeck is funded only by your subscription: no ads, no selling of data, no dependence on your employer. Your logbook belongs to you, wherever you work.",q4:"Can I export my data to Excel?",a4:"Yes. Besides the PDF portfolio you can export all entries as an Excel file. It also opens in Google Sheets or Numbers.",q5:"Is patient data stored?",a5:"No. For each procedure you only save the date, the procedure and your role. An optional OR number is stored encrypted on your device. We cannot read it.",q6:"I don't work in Hamburg. Is it worth it?",a6:"Yes. Logging, sign-off and the PDF portfolio work everywhere. Richtzahlen for more chambers will follow, and we'll let you know as soon as yours is included.",thxh:"Thank you – you're on the list.",thxp:"Know colleagues who still keep tally sheets?",wa:"Share on WhatsApp",cp:"Copy link",cpd:"Link copied",share:"I just joined the CaseDeck waitlist – a logbook app for procedures and Richtzahlen, with one-tap sign-off by your consultant. Launching in Hamburg: https://casedeck.eu/?ref=wa",pq:"Three quick questions",pqo:"(optional)",psp:"Specialty",pyr:"Training year",pch:"Medical chamber",psend:"Send",pok:"Thank you, that helps us a lot.",tagline:"Every case. Signed off.",nav1:"How it works",nav2:"Portfolio",nav3:"For IMGs",nav4:"Sign-off",navcta:"Waitlist",tag:"For your specialty training · Launching in Hamburg",h1:"Never count your cases by hand again.",lead:"Log a procedure in 5 seconds, track your Richtzahlen automatically, get it signed off by your consultant. Your logbook belongs to you – through every hospital move, for life.",elog:"Complements your medical chamber's official eLogbuch, does not replace it.",btn:"Get early access",note:"Coming soon to iOS and Android. Founding members get a price advantage for the first 3 months.",timer:"Logged in",e1:"Faster than a note in your coat pocket",h2a:"Right after the case. In seconds.",s1u:"tap",s1h:"Pick the procedure",s1p:"Search thousands of procedures across every specialty. Your most frequent ones are already on top.",s2u:"taps",s2h:"Set your role",s2p:"Primary surgeon, assistant or supervised. Date and hospital are prefilled.",s3u:"sec",s3h:"Done",s3p:"Saved offline, synced securely to servers in the EU. No patient data needed.",e2:"For life",h2b:"Your career, not a hospital's.",lead2:"Your logbook belongs to you. It follows you from residency to consultant, across every employer and every country.",t1:"Statistics by year, procedure and role",t2:"Every specialty, in German and English",t3:"Export as PDF and Excel, any time",cardsub:"procedures as primary surgeon since 2019",sample:"Sample data",pp1:"Procedure portfolio · General surgery",pth1:"Procedure",pth2:"Count",sig1:"Confirmed, consultant",sig2:"Date",e3:"For every application",h2c:"Your portfolio as a PDF. In one tap.",e5:"Verified, not just claimed",h2f:"Your supervisor confirms. In one tap.",lead6:"Send procedures to your supervising consultant for sign-off. They are verified once through their hospital email address, then confirm with one tap. Every confirmed entry shows who confirmed it.",t4:"Send one entry or a batch for sign-off",t5:"Name, role and date of sign-off shown in the PDF portfolio",t6:"Complements the official eLogbuch, does not replace it",rq1:"Consultant · General surgery · ✓ Hospital email verified",rq2:"Laparoscopic cholecystectomy",rq3:"Today, 07:42 · Primary",rq4:"Confirm",rq5:"✓ Confirmed",legend:"✓ verified by supervising consultant",lead3:"A clean, clear record of your experience, ready for job applications, interviews or as a supporting overview in the recognition process. Filter by period, hospital or specialty. Every entry also exports as an Excel file that opens in Google Sheets too.",e4:"Trained abroad?",h2d:"Show what you can do.",lead4:"For doctors who trained outside Germany: record the experience you already have and present it clearly, in German and English.",i1h:"Import past experience",i1p:"Upload your old logbook as Excel. Or just enter totals.",i1s:"PDF and photo coming soon",i2h:"Export in two languages",i2p:"A German portfolio for your new hospital, an English one for everyone else.",i3h:"German terminology",i3p:"Procedure names in the language your head of department expects.",soonh:"Starting with the Hamburg medical chamber's Richtzahlen",soonp:"Your progress against the Richtzahlen for your Weiterbildung in Hamburg, calculated automatically. More state chambers to follow. CaseDeck is an independent service.",soonpill:"From launch",e6:"Your data, your control.",h2t:"Trust is built in.",tr1h:"Your data belongs to you",tr1p:"Export any time, deletion on request. Your logbook stays with you, even when you change hospitals.",tr2h:"Stored in the EU",tr2p:"Your logbook is kept on servers in the European Union.",tr3h:"GDPR privacy",tr3p:"No tracking, no ads, no selling of data. No patient data needed.",tr4h:"Verified sign-offs",tr4p:"Sign-offs are only possible from verified hospital email addresses.",mbar:"Get early access",h2e:"Every procedure counts.<br>Be there from day one.",lead5:"Sign up and be among the first to get access to CaseDeck. Founding members get a price advantage for the first 3 months.",note2:"We'll be in touch as soon as CaseDeck is ready.",foot:"By doctors, for doctors. Data stored in the EU.",dsl:"Privacy",consent:'I agree that CaseDeck stores my email address to notify me about the launch. I can withdraw at any time. See the <a href="datenschutz.html">privacy policy</a>.',needc:"Please tick the consent box.",err:"Something went wrong. Please try again.",ok:"Thank you. You're on the list.",bad:"Please enter a valid email address.",ph:"your.email@example.com"}
 };
 T.de.ok="Danke. Sie stehen auf der Liste.";T.de.needc="Bitte bestätigen Sie die Einwilligung.";T.de.err="Das hat nicht geklappt. Bitte erneut versuchen.";T.de.bad="Bitte eine gültige E-Mail-Adresse eingeben.";T.de.ph="ihre.email@beispiel.de";
+T.de.thxh="Danke – Sie stehen auf der Liste.";T.de.thxp="Kennen Sie Kolleginnen und Kollegen, die noch Strichlisten führen?";T.de.wa="Per WhatsApp teilen";T.de.cp="Link kopieren";T.de.cpd="Link kopiert";T.de.share="Ich habe mich gerade für CaseDeck eingetragen – Logbuch-App für Eingriffe und Richtzahlen, Bestätigung durch den Oberarzt per Klick. Start in Hamburg: https://casedeck.eu/?ref=wa";T.de.pq="Drei kurze Fragen";T.de.pqo="(freiwillig)";T.de.psp="Fachrichtung";T.de.pyr="Weiterbildungsjahr";T.de.pch="Ärztekammer";T.de.psend="Absenden";T.de.pok="Danke, das hilft uns sehr.";
 document.querySelectorAll('[data-t]').forEach(el=>{T.de[el.dataset.t]=el.innerHTML});
 
 const P={
@@ -411,6 +489,37 @@ document.addEventListener('pointerdown',e=>{const b=e.target.closest('.tap-fx');
 const SUPABASE_URL='https://kelsflzkjwdzbbzdvcby.supabase.co';
 const SUPABASE_KEY='sb_publishable_6D9SWqgs4LiNLEAcHP8LxQ_75O26RiS'; /* publishable key: insert-only via RLS */
 const LIVE=!/claude/.test(location.hostname); /* inside the Claude preview, outside requests are blocked: demo mode */
+
+/* referral source from ?ref=..., e.g. casedeck.eu/?ref=wa */
+const REF=(new URLSearchParams(location.search).get('ref')||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,12);
+const SPEC=[["allg","Allgemeinchirurgie","General surgery"],["visz","Viszeralchirurgie","Visceral surgery"],["ortho","Orthopädie und Unfallchirurgie","Orthopaedics and trauma"],["gefaess","Gefäßchirurgie","Vascular surgery"],["herz","Herzchirurgie","Cardiac surgery"],["thorax","Thoraxchirurgie","Thoracic surgery"],["neuro","Neurochirurgie","Neurosurgery"],["plast","Plastische Chirurgie","Plastic surgery"],["uro","Urologie","Urology"],["gyn","Gynäkologie und Geburtshilfe","Obstetrics and gynaecology"],["hno","HNO","ENT"],["mkg","Mund-Kiefer-Gesichtschirurgie","Oral and maxillofacial surgery"],["anae","Anästhesiologie","Anaesthesiology"],["inn","Innere Medizin","Internal medicine"],["kardio","Kardiologie","Cardiology"],["gastro","Gastroenterologie","Gastroenterology"],["radio","Radiologie","Radiology"],["allgmed","Allgemeinmedizin","General practice"],["andere","Andere","Other"]];
+const YEARS=[["1","1. Jahr","Year 1"],["2","2. Jahr","Year 2"],["3","3. Jahr","Year 3"],["4","4. Jahr","Year 4"],["5","5. Jahr","Year 5"],["6","6. Jahr oder länger","Year 6+"],["fa","Fachärztin / Facharzt","Specialist"],["andere","Andere","Other"]];
+const CHAMB=[["hh","Hamburg"],["bw","Baden-Württemberg"],["by","Bayern"],["be","Berlin"],["bb","Brandenburg"],["hb","Bremen"],["he","Hessen"],["mv","Mecklenburg-Vorpommern"],["ni","Niedersachsen"],["no","Nordrhein"],["rp","Rheinland-Pfalz"],["sl","Saarland"],["sn","Sachsen"],["st","Sachsen-Anhalt"],["sh","Schleswig-Holstein"],["th","Thüringen"],["wl","Westfalen-Lippe"],["ausland","Ausland","Abroad"]];
+const opts=(a,ph)=>`<option value="">${ph}</option>`+a.map(o=>`<option value="${o[0]}">${lang==='en'&&o[2]?o[2]:o[1]}</option>`).join('');
+const WA='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3 1 2.6 1.1 2.8.1.2 1.9 2.9 4.6 4 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg>';
+function thanks(form,email){
+  const t=T[lang],box=form.parentElement,consent=form.nextElementSibling,note=consent&&consent.nextElementSibling;
+  const d=document.createElement('div');d.className='thx';d.setAttribute('role','status');
+  const url='https://wa.me/?text='+encodeURIComponent(t.share);
+  d.innerHTML=`<p class="thx-h"></p><p></p><div class="acts"><a class="wa tap-fx" target="_blank" rel="noopener" href="${url}">${WA}<span></span></a><button type="button" class="cp tap-fx"></button></div>
+  <form class="prof"><b>${t.pq} <small>${t.pqo}</small></b>
+  <select name="sp" aria-label="${t.psp}">${opts(SPEC,t.psp)}</select>
+  <select name="yr" aria-label="${t.pyr}">${opts(YEARS,t.pyr)}</select>
+  <select name="ch" aria-label="${t.pch}">${opts(CHAMB,t.pch)}</select>
+  <button type="submit">${t.psend}</button><p class="pn"></p></form>`;
+  d.querySelector('.thx-h').textContent=t.thxh;d.children[1].textContent=t.thxp;d.querySelector('.wa span').textContent=t.wa;
+  const cp=d.querySelector('.cp');cp.textContent=t.cp;
+  cp.onclick=async()=>{try{await navigator.clipboard.writeText('https://casedeck.eu/?ref=link');cp.textContent=t.cpd}catch(e){}};
+  const pf=d.querySelector('.prof');
+  pf.addEventListener('submit',async e=>{e.preventDefault();const fd=new FormData(pf),row={email,lang,specialty:fd.get('sp')||null,training_year:fd.get('yr')||null,chamber:fd.get('ch')||null};
+    if(!row.specialty&&!row.training_year&&!row.chamber)return;const b=pf.querySelector('button');b.disabled=true;
+    try{if(LIVE){const r=await fetch(SUPABASE_URL+'/rest/v1/waitlist_profile',{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify(row)});if(!r.ok)throw 0}
+      pf.innerHTML='';const ok=document.createElement('p');ok.className='pn';ok.style.color='var(--ink)';ok.textContent=t.pok;pf.appendChild(ok)}
+    catch(err){pf.querySelector('.pn').textContent=t.err;b.disabled=false}});
+  form.hidden=true;if(consent&&consent.classList.contains('consent'))consent.hidden=true;if(note)note.hidden=true;
+  box.insertBefore(d,note?note.nextSibling:null);
+  const mb=$('mbar');if(mb)mb.remove();
+}
 function wire(f,n){
   $(f).addEventListener('submit',async e=>{
     e.preventDefault();const form=$(f),inp=form.querySelector('input[type=email]'),btn=form.querySelector('button');const v=inp.value.trim().toLowerCase();const note=$(n);const c=$(f==='f1'?'c1':'c2');
@@ -420,12 +529,12 @@ function wire(f,n){
     btn.disabled=true;
     try{
       if(LIVE&&SUPABASE_URL&&SUPABASE_KEY){
-        const res=await fetch(SUPABASE_URL+'/rest/v1/waitlist',{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({email:v,lang,source:f==='f1'?'hero':'footer',consent_text:$(f==='f1'?'c1':'c2').parentElement.textContent.trim().slice(0,500),referrer:(document.referrer||'').slice(0,300)})});
+        const res=await fetch(SUPABASE_URL+'/rest/v1/waitlist',{method:'POST',headers:{apikey:SUPABASE_KEY,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({email:v,lang,source:(f==='f1'?'hero':'footer')+(REF?':'+REF:''),consent_text:$(f==='f1'?'c1':'c2').parentElement.textContent.trim().slice(0,500),referrer:(document.referrer||'').slice(0,300)})});
         if(!res.ok&&res.status!==409)throw new Error(res.status);
       }else{
         try{const a=JSON.parse(localStorage.getItem('medlog-waitlist')||'[]');if(!a.includes(v))a.push(v);localStorage.setItem('medlog-waitlist',JSON.stringify(a))}catch(err){}
       }
-      say('ok',1);inp.value='';c.checked=false;
+      say('ok',1);inp.value='';c.checked=false;thanks(form,v);
     }catch(err){say('err')}
     btn.disabled=false;
   });
