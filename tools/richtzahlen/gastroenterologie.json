@@ -1,0 +1,84 @@
+{
+ "wboNumber": "13.4",
+ "name": "Innere Medizin und Gastroenterologie",
+ "pages": "73–76",
+ "items": [
+  {
+   "id": "gi.abdo_sono",
+   "section": "Gemeinsame Inhalte im Gebiet Innere Medizin: Diagnostische Verfahren",
+   "name": "Sonographie Abdomen & Retroperitoneum",
+   "text": "B-Modus-Sonographie des Abdomens und Retroperitoneums einschließlich der Nieren und ableitenden Harnwege",
+   "goal": 400
+  },
+  {
+   "id": "gi.abdo_duplex",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Duplex abdominelle Gefäße",
+   "text": "Duplex-Sonographie der abdominellen, retroperitonealen und mediastinalen Gefäße",
+   "goal": 100
+  },
+  {
+   "id": "gi.eus",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Endosonographie",
+   "text": "Endosonographie des oberen Gastrointestinaltrakts (Ösophagus, Magen/Darm, Gallenwege, Pankreas) und des Rektums",
+   "goal": 100
+  },
+  {
+   "id": "gi.ogd",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Gastroskopie (ÖGD)",
+   "text": "Ösophago-Gastro-Duodenoskopie einschließlich Zoom- und Chromoendoskopie",
+   "goal": 300
+  },
+  {
+   "id": "gi.colonoscopy",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Ileo-Koloskopie",
+   "text": "Ileo-Koloskopie einschließlich Zoom- und Chromoendoskopie",
+   "goal": 300
+  },
+  {
+   "id": "gi.sigmoidoscopy",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Rektosigmoidoskopie",
+   "text": "Rektosigmoidoskopie",
+   "goal": 100
+  },
+  {
+   "id": "gi.proctoscopy",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Proktoskopie",
+   "text": "Proktoskopie",
+   "goal": 25
+  },
+  {
+   "id": "gi.therapeutic",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Therapeutische Endoskopie",
+   "text": "Indikation, Durchführung und Befunderstellung bei endoskopisch-therapeutischen Eingriffen im oberen, mittleren und unteren Verdauungstrakt, insbesondere PEG, endoskopische Blutstillung, Varizentherapie, Thermokoagulation, Stenteinlage, Polypektomie, Mukosektomie, Bougierung bzw. Dilatation",
+   "goal": 100
+  },
+  {
+   "id": "gi.sedation",
+   "section": "Spezifische Inhalte: Gastroenterologie",
+   "name": "Sedierung in der Endoskopie",
+   "text": "Sedierungen und Überwachung von Patienten in der Endoskopie",
+   "goal": 100
+  },
+  {
+   "id": "gi.tumour_boards",
+   "section": "Medikamentöse Tumortherapie und Supportivtherapie",
+   "name": "Tumorkonferenz: Falldarstellung",
+   "text": "Regelmäßige Teilnahme an interdisziplinären Tumorkonferenzen, davon Falldarstellungen",
+   "goal": 20
+  },
+  {
+   "id": "gi.tumour_therapy",
+   "section": "Medikamentöse Tumortherapie und Supportivtherapie",
+   "name": "Medikamentöse Tumortherapie",
+   "text": "Medikamentöse Therapie bei Patienten mit Tumoren der Facharztkompetenz in Behandlungsfällen",
+   "goal": 100
+  }
+ ]
+}

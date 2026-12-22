@@ -1,0 +1,86 @@
+{
+ "wboNumber": "13.1",
+ "name": "Innere Medizin",
+ "pages": "63–65",
+ "items": [
+  {
+   "id": "im.abdo_sono",
+   "section": "Gemeinsame Inhalte im Gebiet Innere Medizin: Diagnostische Verfahren",
+   "name": "Sonographie Abdomen & Retroperitoneum",
+   "text": "B-Modus-Sonographie des Abdomens und Retroperitoneums einschließlich der Nieren und ableitenden Harnwege",
+   "goal": 400
+  },
+  {
+   "id": "im.holter",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "Langzeit-EKG",
+   "text": "Langzeit-EKG",
+   "goal": 100
+  },
+  {
+   "id": "im.thyroid_sono",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "Sonographie Schilddrüse",
+   "text": "B-Modus-Sonographie der Schilddrüse",
+   "goal": 150
+  },
+  {
+   "id": "im.limb_duplex",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "Duplex Extremitätengefäße",
+   "text": "Duplex-Sonographie der Extremitätengefäße",
+   "goal": null,
+   "parts": [
+    {
+     "id": "im.limb_duplex.arterial",
+     "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+     "name": "Arteriell",
+     "text": "davon arteriell",
+     "goal": 100
+    },
+    {
+     "id": "im.limb_duplex.venous",
+     "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+     "name": "Venös",
+     "text": "davon venös",
+     "goal": 100
+    }
+   ]
+  },
+  {
+   "id": "im.abdo_duplex",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "Duplex abdominelle Gefäße",
+   "text": "Duplex-Sonographie der abdominellen, retroperitonealen und mediastinalen Gefäße",
+   "goal": 100
+  },
+  {
+   "id": "im.carotid_duplex",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "Duplex hirnversorgende Arterien",
+   "text": "Duplex-Sonographie der extrakraniellen hirnversorgenden Arterien",
+   "goal": 100
+  },
+  {
+   "id": "im.tte",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "TTE (B-/M-Modus)",
+   "text": "Transthorakale B-/M-Modus-Echokardiographie bei Erwachsenen und Jugendlichen",
+   "goal": 400
+  },
+  {
+   "id": "im.tte_doppler",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "TTE (Doppler/Duplex)",
+   "text": "Transthorakale Doppler-/Duplex-Echokardiographie bei Erwachsenen und Jugendlichen",
+   "goal": 100
+  },
+  {
+   "id": "im.ogd",
+   "section": "Spezifische Inhalte: Allgemeine Innere Medizin",
+   "name": "Gastroskopie (richtungsweisend)",
+   "text": "Richtungsweisende Ösophago-Gastro-Duodenoskopien",
+   "goal": 50
+  }
+ ]
+}

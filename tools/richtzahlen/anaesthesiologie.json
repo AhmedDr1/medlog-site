@@ -1,0 +1,167 @@
+{
+ "wboNumber": "2",
+ "name": "Anästhesiologie",
+ "pages": "18–19",
+ "items": [
+  {
+   "id": "anae.fibreoptic",
+   "section": "Anästhesiologische Verfahren und Techniken",
+   "name": "Fiberoptische / videoassistierte Intubation",
+   "text": "Atemwegsmanagement, technische Maßnahmen zur Behandlung des einfachen und des schwierigen Atemweges einschließlich der schwierigen Intubation (Difficult Airway), davon fiberoptische Techniken einschließlich fiberoptische Intubationen, davon können bis zu 50% durch Simulation erfolgen, sowie videoassistierte Intubationsverfahren",
+   "goal": 45
+  },
+  {
+   "id": "anae.ultrasound",
+   "section": "Anästhesiologische Verfahren und Techniken",
+   "name": "Ultraschall in der Anästhesie",
+   "text": "Durchführung anästhesierelevanter Ultraschallverfahren bei unterschiedlichen Maßnahmen, insbesondere bei ZVK-Anlage, Pleurapunktion, sonographisch gesteuerter Gefäßpunktion und Regionalanästhesie",
+   "goal": 50
+  },
+  {
+   "id": "anae.procedures",
+   "section": "Anästhesiologische Verfahren und Techniken",
+   "name": "Anästhesieverfahren",
+   "text": "Durchführung von Anästhesieverfahren",
+   "goal": 1800,
+   "parts": [
+    {
+     "id": "anae.procedures.abdominal",
+     "section": "Anästhesiologische Verfahren und Techniken",
+     "name": "Abdomineller Eingriff",
+     "text": "davon bei abdominellen Eingriffen",
+     "goal": 300
+    },
+    {
+     "id": "anae.procedures.asa3",
+     "section": "Anästhesiologische Verfahren und Techniken",
+     "name": "ASA 3 oder höher",
+     "text": "davon bei Patienten mit mindestens ASA 3-Klassifikation",
+     "goal": 100
+    }
+   ]
+  },
+  {
+   "id": "anae.intracranial",
+   "section": "Anästhesie bei neurochirurgischen und neurointerventionellen Eingriffen",
+   "name": "Mitwirkung: intrakraniell",
+   "text": "Mitwirkung bei Anästhesien für intrakranielle Eingriffe",
+   "goal": 25
+  },
+  {
+   "id": "anae.paediatric",
+   "section": "Kinderanästhesie",
+   "name": "Kind unter 5 Jahren",
+   "text": "Durchführung von Anästhesien bei Säuglingen und Kleinkindern bis zum vollendeten 5. Lebensjahr",
+   "goal": 50
+  },
+  {
+   "id": "anae.obstetric",
+   "section": "Anästhesie bei Schwangeren und in der Geburtshilfe",
+   "name": "Geburtshilfe",
+   "text": "Durchführung von Anästhesieverfahren in der Geburtshilfe",
+   "goal": 50,
+   "parts": [
+    {
+     "id": "anae.obstetric.caesarean",
+     "section": "Anästhesie bei Schwangeren und in der Geburtshilfe",
+     "name": "Kaiserschnitt",
+     "text": "davon bei Kaiserschnitten",
+     "goal": 25
+    }
+   ]
+  },
+  {
+   "id": "anae.intrathoracic",
+   "section": "Anästhesie bei Thoraxeingriffen",
+   "name": "Mitwirkung: intrathorakal",
+   "text": "Mitwirkung bei Anästhesien für intrathorakale Eingriffe",
+   "goal": 25
+  },
+  {
+   "id": "anae.head_neck",
+   "section": "Anästhesie bei Operationen im Kopf-Hals-Bereich",
+   "name": "Kopf-Hals-Eingriff",
+   "text": "Anästhesien bei Eingriffen im Kopf-Hals-Bereich auch mit schwierigem Zugang zum Atemweg in der Augenheilkunde, Hals-Nasen-Ohrenheilkunde, Mund-Kiefer-Gesichtschirurgie, Neurochirurgie oder Plastischen, Rekonstruktiven und Ästhetischen Chirurgie",
+   "goal": 100
+  },
+  {
+   "id": "anae.neuraxial",
+   "section": "Regionalanästhesie",
+   "name": "Rückenmarksnahe Regionalanästhesie",
+   "text": "Durchführung rückenmarksnaher Regionalanästhesien einschließlich intraoperativer Überwachung, postoperativer Patientenversorgung, postoperativer Schmerztherapie",
+   "goal": 50
+  },
+  {
+   "id": "anae.peripheral",
+   "section": "Regionalanästhesie",
+   "name": "Periphere Regionalanästhesie",
+   "text": "Durchführung peripher-regionalanästhesiologischer Verfahren einschließlich intraoperativer Überwachung, postoperativer Patientenversorgung, postoperativer Schmerztherapie",
+   "goal": 50
+  },
+  {
+   "id": "anae.outpatient",
+   "section": "Anästhesie bei ambulanten Patienten",
+   "name": "Ambulanter Eingriff",
+   "text": "Durchführung von Anästhesien bei ambulanten Eingriffen unter Beachtung der Rahmenbedingungen und des spezifischen Risikos sowie Sicherstellung der perioperativen Versorgung",
+   "goal": 50
+  },
+  {
+   "id": "anae.icu_multiorgan",
+   "section": "Intensivmedizin",
+   "name": "Intensiv: ≥ 2 Organsysteme",
+   "text": "Intensivmedizinische Behandlung von Patienten mit Funktionsstörungen von mindestens zwei vitalen Organsystemen",
+   "goal": 100
+  },
+  {
+   "id": "anae.ventilation",
+   "section": "Intensivmedizin",
+   "name": "Beatmung & Weaning",
+   "text": "Atemunterstützende Maßnahmen bei nicht-intubierten Patienten, differenzierte Beatmungstechniken einschließlich Beatmungsentwöhnung bei langzeitbeatmeten Patienten",
+   "goal": 50
+  },
+  {
+   "id": "anae.lines",
+   "section": "Intensivmedizin",
+   "name": "Punktionen & Katheter",
+   "text": "Punktions- und Katheterisierungstechniken, auch sonographisch gesteuert, davon",
+   "goal": null,
+   "parts": [
+    {
+     "id": "anae.lines.cvc",
+     "section": "Intensivmedizin",
+     "name": "Zentralvenöser Zugang",
+     "text": "zentralvenöse Zugänge",
+     "goal": 30
+    },
+    {
+     "id": "anae.lines.arterial",
+     "section": "Intensivmedizin",
+     "name": "Arterieller Zugang",
+     "text": "arterielle Zugänge",
+     "goal": 30
+    },
+    {
+     "id": "anae.lines.pleural",
+     "section": "Intensivmedizin",
+     "name": "Pleurapunktion / -drainage",
+     "text": "Pleurapunktionen, Pleuradrainagen",
+     "goal": 5
+    }
+   ]
+  },
+  {
+   "id": "anae.bronchoscopy",
+   "section": "Intensivmedizin",
+   "name": "Tracheo- / Bronchoskopie",
+   "text": "Tracheo- und Bronchoskopien",
+   "goal": 25
+  },
+  {
+   "id": "anae.crisis_training",
+   "section": "Notfall- und Zwischenfallmanagement, Trauma und Verbrennungen, Rettungswesen",
+   "name": "Zwischenfalltraining",
+   "text": "Zwischenfalltraining",
+   "goal": 5
+  }
+ ]
+}

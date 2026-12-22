@@ -1,0 +1,279 @@
+{
+ "wboNumber": "7.8",
+ "name": "Viszeralchirurgie",
+ "pages": "44–45",
+ "items": [
+  {
+   "id": "vs.cvc",
+   "section": "Gemeinsame Inhalte im Gebiet Chirurgie: Notfall- und Intensivmedizin",
+   "name": "Zentralvenöser Zugang",
+   "text": "Zentralvenöse Zugänge",
+   "goal": 20
+  },
+  {
+   "id": "vs.emergency_abdo",
+   "section": "Viszeralchirurgische Notfälle",
+   "name": "Notfalleingriff Bauchraum",
+   "text": "Notfalleingriffe im Bauchraum, z. B. bei Ileus, Blutung, Peritonitis, Milzruptur, Hohlorganperforationen einschließlich abdomineller Vakuumtherapie (VAC)",
+   "goal": 20
+  },
+  {
+   "id": "vs.abdo_sono",
+   "section": "Diagnostische Verfahren",
+   "name": "Sonographie Abdomen",
+   "text": "Sonographische Untersuchungen des Abdomens und des Retroperitoneums",
+   "goal": 400
+  },
+  {
+   "id": "vs.uro_sono",
+   "section": "Diagnostische Verfahren",
+   "name": "Sonographie Urogenitalorgane",
+   "text": "Sonographische Untersuchungen der Urogenitalorgane",
+   "goal": 200
+  },
+  {
+   "id": "vs.duplex",
+   "section": "Diagnostische Verfahren",
+   "name": "Duplex abdominelle Gefäße",
+   "text": "Duplexsonographie der abdominellen und retroperitonealen Gefäße sowie des Mediastinum",
+   "goal": 100
+  },
+  {
+   "id": "vs.efast",
+   "section": "Diagnostische Verfahren",
+   "name": "Notfallsonographie (eFAST)",
+   "text": "Notfallsonographien (eFAST)",
+   "goal": 50
+  },
+  {
+   "id": "vs.neck_sono",
+   "section": "Diagnostische Verfahren",
+   "name": "Sonographie Halsregion",
+   "text": "Richtungsweisende Sonographien der Halsregion",
+   "goal": 50
+  },
+  {
+   "id": "vs.ogd",
+   "section": "Diagnostische Verfahren",
+   "name": "Gastroskopie (ÖGD)",
+   "text": "Ösophagogastroduodenoskopie",
+   "goal": 50
+  },
+  {
+   "id": "vs.colonoscopy",
+   "section": "Diagnostische Verfahren",
+   "name": "Koloskopie",
+   "text": "Koloskopie",
+   "goal": 50
+  },
+  {
+   "id": "vs.sigmoidoscopy",
+   "section": "Diagnostische Verfahren",
+   "name": "Rektosigmoidoskopie",
+   "text": "Rektosigmoidoskopie",
+   "goal": 50
+  },
+  {
+   "id": "vs.proctoscopy",
+   "section": "Diagnostische Verfahren",
+   "name": "Proktoskopie",
+   "text": "Proktoskopie",
+   "goal": 50
+  },
+  {
+   "id": "vs.soft_tumour",
+   "section": "Weichteilverletzungen, Wunden und Verbrennungen",
+   "name": "Gutartiger Weichteiltumor",
+   "text": "Resektion gutartiger oberflächlicher und peripherer Weichteiltumore",
+   "goal": 20
+  },
+  {
+   "id": "vs.abscess",
+   "section": "Weichteilverletzungen, Wunden und Verbrennungen",
+   "name": "Hautabszess",
+   "text": "Inzision und Exzision von Hautabszessen",
+   "goal": 20
+  },
+  {
+   "id": "vs.port",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Portkatheter",
+   "text": "Implantation und Explantation von intravenösen Portkathetern",
+   "goal": 20
+  },
+  {
+   "id": "vs.haemorrhoids",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Hämorrhoiden- / Fissur-OP",
+   "text": "Hämorrhoidenoperation einschließlich Therapie einer Fissur",
+   "goal": 20
+  },
+  {
+   "id": "vs.lymph_node",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Lymphknotenbiopsie / -dissektion",
+   "text": "Lymphknotenbiopsie bzw. -dissektion",
+   "goal": 5
+  },
+  {
+   "id": "vs.hernia",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Hernien",
+   "text": "Operative Therapie von Hernien, auch minimal invasiv, davon",
+   "goal": null,
+   "parts": [
+    {
+     "id": "vs.hernia.inguinal",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Leistenhernie",
+     "text": "Leistenhernie",
+     "goal": 40
+    },
+    {
+     "id": "vs.hernia.abdominal_wall",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Bauchwandhernie",
+     "text": "Bauchwandhernie",
+     "goal": 10
+    },
+    {
+     "id": "vs.hernia.incisional",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Narbenhernie",
+     "text": "Narbenhernie",
+     "goal": 10
+    }
+   ]
+  },
+  {
+   "id": "vs.laparotomy",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Laparotomie & Verschluss",
+   "text": "Laparotomien und deren Verschluss",
+   "goal": 50
+  },
+  {
+   "id": "vs.laparoscopy",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Laparoskopie",
+   "text": "Laparoskopien",
+   "goal": 50
+  },
+  {
+   "id": "vs.resections",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Resektionen",
+   "text": "Resektionen, Übernähungen, Exstirpationen, konventionelle, endoskopische und interventionelle Techniken, auch minimal invasiv, insbesondere",
+   "goal": null,
+   "parts": [
+    {
+     "id": "vs.resections.appendix",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Appendektomie",
+     "text": "Appendektomie",
+     "goal": 20
+    },
+    {
+     "id": "vs.resections.chole",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Cholezystektomie",
+     "text": "Cholecystektomie",
+     "goal": 35
+    },
+    {
+     "id": "vs.resections.explorative",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Explorative Laparotomie / Laparoskopie",
+     "text": "Explorative Laparotomie und/oder Laparoskopie",
+     "goal": 30
+    },
+    {
+     "id": "vs.resections.small_bowel",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Dünndarmresektion",
+     "text": "Dünndarmresektion",
+     "goal": 10
+    },
+    {
+     "id": "vs.resections.stoma",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Stomaanlage / -rückverlagerung",
+     "text": "Stomaanlage und Stomarückverlagerung",
+     "goal": 10
+    },
+    {
+     "id": "vs.resections.colon",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Eingriff am Kolon",
+     "text": "Eingriffe am Kolon",
+     "goal": 30
+    },
+    {
+     "id": "vs.resections.fundoplication",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Fundoplicatio",
+     "text": "Fundoplicatio einschließlich minimal invasiver Verfahren",
+     "goal": 5
+    },
+    {
+     "id": "vs.resections.splenectomy",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Splenektomie",
+     "text": "Splenektomie",
+     "goal": 3
+    },
+    {
+     "id": "vs.resections.gastric",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Magenteilresektion",
+     "text": "Magenteilresektion",
+     "goal": 3
+    },
+    {
+     "id": "vs.resections.liver_wedge",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Leber-Wedge-Resektion",
+     "text": "Leberwedgeresektion",
+     "goal": 3
+    },
+    {
+     "id": "vs.resections.rectal",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Enddarmoperation",
+     "text": "Enddarmoperation",
+     "goal": 10
+    },
+    {
+     "id": "vs.resections.adhesiolysis",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Komplexe Adhäsiolyse",
+     "text": "komplexe Adhäsiolyse",
+     "goal": 10
+    }
+   ]
+  },
+  {
+   "id": "vs.first_assist",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Erste Assistenz: höherer Schwierigkeitsgrad",
+   "text": "Erste Assistenz bei Eingriffen höherer Schwierigkeitsgrade, z. B. Pankreasresektion, Gastrektomie, Rektumresektion",
+   "goal": 80
+  },
+  {
+   "id": "vs.thyroid",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen des Kopf- und Halsbereichs",
+   "name": "Schilddrüseneingriff",
+   "text": "Eingriffe an der Schilddrüse",
+   "goal": 25,
+   "parts": [
+    {
+     "id": "vs.thyroid.resection",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen des Kopf- und Halsbereichs",
+     "name": "Resektion",
+     "text": "davon Schilddrüsenresektion",
+     "goal": 20
+    }
+   ]
+  }
+ ]
+}

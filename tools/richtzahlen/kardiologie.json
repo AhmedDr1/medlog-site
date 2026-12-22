@@ -1,0 +1,144 @@
+{
+ "wboNumber": "13.7",
+ "name": "Innere Medizin und Kardiologie",
+ "pages": "84–87",
+ "items": [
+  {
+   "id": "cardio.abdo_sono",
+   "section": "Gemeinsame Inhalte im Gebiet Innere Medizin: Diagnostische Verfahren",
+   "name": "Sonographie Abdomen & Retroperitoneum",
+   "text": "B-Modus-Sonographie des Abdomens und Retroperitoneums einschließlich der Nieren und ableitenden Harnwege",
+   "goal": 400
+  },
+  {
+   "id": "cardio.expert_reports",
+   "section": "Übergreifende Inhalte der Facharzt-Weiterbildung",
+   "name": "Gutachten",
+   "text": "Wissenschaftlich begründete Gutachtenerstellung bei Herz-Kreislauf-Erkrankungen",
+   "goal": 5
+  },
+  {
+   "id": "cardio.holter",
+   "section": "Diagnostische Verfahren in der Kardiologie",
+   "name": "Langzeit-EKG",
+   "text": "Langzeit-EKG für spezielle kardiologische Fragestellungen",
+   "goal": 100
+  },
+  {
+   "id": "cardio.echo",
+   "section": "Echokardiographie",
+   "name": "Echokardiographie",
+   "text": "B-/M-Modus- und Doppler-/Duplex-Echokardiographie",
+   "goal": null,
+   "parts": [
+    {
+     "id": "cardio.echo.tte",
+     "section": "Echokardiographie",
+     "name": "Transthorakal (TTE)",
+     "text": "davon transthorakal",
+     "goal": 400
+    },
+    {
+     "id": "cardio.echo.tee",
+     "section": "Echokardiographie",
+     "name": "Transösophageal (TEE)",
+     "text": "davon transösophageal",
+     "goal": 50
+    }
+   ]
+  },
+  {
+   "id": "cardio.stress_echo",
+   "section": "Echokardiographie",
+   "name": "Stress-Echokardiographie",
+   "text": "Stress-Echokardiographie",
+   "goal": 20
+  },
+  {
+   "id": "cardio.cardioversion",
+   "section": "Rhythmologie",
+   "name": "Kardioversion / Defibrillation",
+   "text": "Planung und Durchführung der Resynchronisationstherapie, insbesondere Kardioversion, Defibrillation und antitachykardem Pacing bei tachykarder Herzrhythmusstörung einschließlich Analgosedierung und Monitoring",
+   "goal": 25
+  },
+  {
+   "id": "cardio.pacing_leads",
+   "section": "Rhythmologie",
+   "name": "Schrittmachersonde",
+   "text": "Applikation von Schrittmachersonden",
+   "goal": 25
+  },
+  {
+   "id": "cardio.device_followup",
+   "section": "Rhythmologie",
+   "name": "Device-Indikation & -Nachsorge",
+   "text": "Indikationsstellung für Devices und Nachsorge aktiver Herzrhythmusimplantate, z. B. Ereignisrekorder, Ein-, Zwei- und Dreikammer-Herzschrittmacher, implantierbare Defibrillatoren",
+   "goal": 100
+  },
+  {
+   "id": "cardio.ep",
+   "section": "Rhythmologie",
+   "name": "Mitwirkung: EPU / Ablation",
+   "text": "Mitwirkung bei invasiven elektrophysiologischen Untersuchungen und bei Interventionen einschließlich Katheterablationen",
+   "goal": 25
+  },
+  {
+   "id": "cardio.device_implant",
+   "section": "Rhythmologie",
+   "name": "Mitwirkung: Device-Implantation",
+   "text": "Mitwirkung bei der Implantation von Ereignisrekordern, Ein- Zwei- und Dreikammer-Herzschrittmachern und aktiven Herzrhythmusimplantaten",
+   "goal": 25
+  },
+  {
+   "id": "cardio.coronary_angio",
+   "section": "Herzkatheter-Diagnostik und koronare, kardiale und vaskuläre Intervention",
+   "name": "Koronarangiographie",
+   "text": "Indikation, Durchführung und Befunderstellung selektiver Koronarangiographien einschließlich Bypass-Darstellung und Laevokardiographie",
+   "goal": 200
+  },
+  {
+   "id": "cardio.right_heart",
+   "section": "Herzkatheter-Diagnostik und koronare, kardiale und vaskuläre Intervention",
+   "name": "Rechtsherzkatheter",
+   "text": "Indikation, Durchführung und Befunderstellung von Rechtsherzkatheterisationen",
+   "goal": 20
+  },
+  {
+   "id": "cardio.pci",
+   "section": "Herzkatheter-Diagnostik und koronare, kardiale und vaskuläre Intervention",
+   "name": "Mitwirkung: Koronarintervention",
+   "text": "Mitwirkung bei Koronarinterventionen einschließlich kathetergestützter Klappenintervention, Verschluss von PFO, ASD und VSD sowie des linken Vorhofohrs (LAA)",
+   "goal": 50,
+   "parts": [
+    {
+     "id": "cardio.pci.acs",
+     "section": "Herzkatheter-Diagnostik und koronare, kardiale und vaskuläre Intervention",
+     "name": "Notfall / AKS",
+     "text": "davon im Rahmen von Notfällen bzw. der Therapie eines akuten Koronarsyndroms (AKS)",
+     "goal": 15
+    }
+   ]
+  },
+  {
+   "id": "cardio.cmr",
+   "section": "Magnetresonanztomographie des Herzens",
+   "name": "Kardio-MRT: Befundung",
+   "text": "Indikationsstellung und Befundinterpretation der kardialen MRT",
+   "goal": 40
+  },
+  {
+   "id": "cardio.cmr_assist",
+   "section": "Magnetresonanztomographie des Herzens",
+   "name": "Kardio-MRT: Mitwirkung",
+   "text": "Mitwirkung bei der Untersuchung und Befunderstellung der kardialen MRT",
+   "goal": 10
+  },
+  {
+   "id": "cardio.cct",
+   "section": "Computertomographie des Herzens",
+   "name": "Kardio-CT: Befundung",
+   "text": "Indikationsstellung und Befundinterpretation der kardialen CT",
+   "goal": 50
+  }
+ ]
+}
