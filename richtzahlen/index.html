@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Richtzahlen Facharztweiterbildung Hamburg (WBO 2020) | CaseDeck</title>
+<meta name="description" content="Richtzahlen der Weiterbildungsordnung Hamburg für 8 Fachgebiete: Chirurgie, Orthopädie und Unfallchirurgie, Anästhesiologie, Innere Medizin und mehr. Mit Quelle und Stand.">
+<link rel="canonical" href="https://casedeck.eu/richtzahlen/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://casedeck.eu/richtzahlen/">
+<meta property="og:title" content="Richtzahlen für die Weiterbildung in Hamburg">
+<meta property="og:description" content="Alle Richtzahlen für 8 Fachgebiete, mit Quelle.">
+<meta property="og:image" content="https://casedeck.eu/og-image.png">
+<meta property="og:site_name" content="CaseDeck">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+/* Same colours, type and shapes as the landing page (index.html). Built from tools/richtzahlen/template.html. */
+:root{--bg:#fff;--ink:#0b0b0c;--mute:#6e6e73;--soft:#f5f5f7;--line:#e5e5ea;--acc:#0e6e7e;--okbg:#dcfce7;--okink:#166534;--err:#b42318}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable","Segoe UI",Inter,Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+h1,h2,p{margin:0}
+h1,h2{letter-spacing:-.035em;line-height:1.06;text-wrap:balance;font-weight:800;overflow-wrap:break-word;hyphens:manual}
+h1{font-size:clamp(29px,9.2vw,64px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}
+.wrap{max-width:780px;margin:0 auto}
+.wide{max-width:1080px;margin:0 auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(18px);-webkit-backdrop-filter:saturate(180%) blur(18px);border-bottom:1px solid var(--line)}
+nav div{display:flex;align-items:center;justify-content:space-between;height:60px;padding-inline:max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;letter-spacing:-.02em;text-decoration:none}
+.logo img{display:block}
+.navcta{font-size:14px;font-weight:600;text-decoration:none;background:var(--acc);color:#fff;padding:9px 16px;border-radius:99px;white-space:nowrap}
+.top{padding-top:clamp(36px,5vw,64px);padding-bottom:0}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--mute);margin-top:18px;max-width:34em;text-wrap:pretty}
+.src{margin-top:24px;background:var(--soft);border-radius:18px;padding:16px 20px;font-size:15px;color:var(--mute)}
+.src b{color:var(--ink);font-weight:600}
+.src p+p{margin-top:4px}
+/* list */
+.list{padding-top:clamp(28px,4vw,44px)}
+table{width:100%;border-collapse:collapse}
+thead th{font-size:13px;font-weight:600;color:var(--mute);text-align:left;padding:0 0 4px}
+thead th:last-child{text-align:right}
+.sec th{font-size:20px;line-height:1.25;letter-spacing:-.02em;font-weight:700;text-align:left;padding:34px 0 10px;text-wrap:balance}
+tbody:first-of-type .sec th{padding-top:18px}
+tbody tr:not(.sec){border-top:1px solid var(--line)}
+tbody tr:not(.sec) th{font-weight:500;text-align:left;padding:13px 16px 13px 0;vertical-align:baseline}
+tbody small{display:block;font-size:14px;line-height:1.4;font-weight:400;color:var(--mute);margin-top:2px;max-width:44em}
+tbody td{text-align:right;font-weight:700;font-size:19px;letter-spacing:-.01em;font-variant-numeric:tabular-nums;vertical-align:baseline;padding:13px 0;white-space:nowrap;width:4em}
+tbody tr.part th{font-weight:400;padding-left:20px}
+tbody tr.part td{font-weight:500;font-size:17px}
+.after{margin-top:28px;display:grid;gap:22px;justify-items:start}
+.after p{font-size:15px;color:var(--mute);max-width:44em}
+.btn2{display:inline-flex;align-items:center;gap:9px;font-size:16px;font-weight:600;text-decoration:none;padding:13px 22px;border-radius:99px;background:#1a7f44;color:#fff;min-height:50px}
+.btn2 svg{width:20px;height:20px;fill:currentColor}
+/* waitlist */
+.soft{background:var(--soft)}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,80px);align-items:center}
+@media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
+.rz{background:var(--bg);border-radius:28px;padding:clamp(22px,3vw,32px);box-shadow:0 1px 2px rgba(0,0,0,.04),0 24px 48px -28px rgba(0,0,0,.18);max-width:440px;width:100%;justify-self:center}
+.rz-h b{display:block;font-size:18px;letter-spacing:-.02em}.rz-h small,.sample{color:var(--mute);font-size:14px}
+.sample{font-size:13px;margin-top:18px}
+.rz-r{margin-top:18px}
+.rz-l{display:flex;align-items:baseline;hyphens:auto;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:8px}
+.rz-l em{flex:none;font-style:normal;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rz-l em.done{color:var(--okink);background:var(--okbg);border-radius:99px;padding:1px 9px;font-size:13px}
+.rz-r i{display:block;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
+.rz-r i::after{content:"";display:block;height:100%;width:var(--p);border-radius:5px;background:var(--acc)}
+form{margin-top:26px;max-width:480px}
+.fields{display:flex;gap:10px;flex-wrap:wrap}
+input[type=email]{flex:1 1 220px;font:inherit;font-size:16px;padding:15px 20px;border-radius:99px;border:1px solid #8e8e93;background:var(--bg);color:var(--ink);min-height:52px}
+input[type=email]:focus{outline:2px solid var(--ink);outline-offset:1px}
+input[aria-invalid=true]{border-color:var(--err)}
+form button{font:inherit;font-size:16px;font-weight:600;padding:15px 26px;border-radius:99px;border:0;background:var(--acc);color:#fff;cursor:pointer;min-height:52px}
+form button:disabled{opacity:.6}
+@media(max-width:560px){form button{flex:1 1 100%}}
+.consent{display:flex;gap:10px;align-items:flex-start;margin-top:14px;font-size:13px;line-height:1.45;color:var(--mute);cursor:pointer}
+.consent input{width:18px;height:18px;margin:0;flex:none;accent-color:var(--acc)}
+.msg{font-size:15px;margin-top:12px;color:var(--err);min-height:24px}
+.ok{margin-top:26px;background:var(--bg);border-radius:20px;padding:20px 22px;max-width:480px}
+.ok b{display:block;font-size:18px;letter-spacing:-.02em}
+.ok p{color:var(--mute)}
+[hidden]{display:none!important}
+/* questions */
+.faq{margin-top:24px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:20px 40px 20px 0;font-weight:600;font-size:18px;line-height:1.35;letter-spacing:-.01em;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;translate:0 -50%;font-size:24px;font-weight:300;color:var(--mute)}
+.faq details[open] summary::after{content:"–"}
+.faq details p{color:var(--mute);padding:0 0 22px;max-width:40em}
+.others{padding-top:0}
+.fach{list-style:none;margin:24px 0 0;padding:0;border-top:1px solid var(--line)}
+.fach a{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 4px 16px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:18px;letter-spacing:-.01em}
+.fach a::after{content:"";flex:none;width:9px;height:9px;border:solid var(--mute);border-width:2px 2px 0 0;rotate:45deg}
+.fach a:hover{color:var(--acc)}
+footer{padding:32px max(5vw,16px);font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+footer div{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.after .btn2,#join,.fragen,.others,footer{display:none}.band{padding:0}body{font-size:11pt}tr{break-inside:avoid}.sec{break-after:avoid}}
+</style>
+</head>
+<body>
+<nav aria-label="Hauptnavigation"><div>
+  <a class="logo" href="/"><img src="/logo.svg" alt="" width="28" height="28">CaseDeck</a>
+  <a class="navcta" href="/#join">Warteliste</a>
+</div></nav>
+<main>
+<header class="band top"><div class="wrap">
+  <h1>Richtzahlen Hamburg</h1>
+  <p class="lead">Alle Richtzahlen der Weiterbildungsordnung der Ärztekammer Hamburg, übersichtlich nach Fachgebiet.</p>
+</div></header>
+<section class="band list" aria-label="Fachgebiete"><div class="wrap">
+  <ul class="fach">
+    <li><a href="/richtzahlen/allgemeinchirurgie-hamburg/">Allgemeinchirurgie</a></li>
+    <li><a href="/richtzahlen/viszeralchirurgie-hamburg/">Viszeralchirurgie</a></li>
+    <li><a href="/richtzahlen/orthopaedie-unfallchirurgie-hamburg/">Orthopädie und Unfallchirurgie</a></li>
+    <li><a href="/richtzahlen/herzchirurgie-hamburg/">Herzchirurgie</a></li>
+    <li><a href="/richtzahlen/anaesthesiologie-hamburg/">Anästhesiologie</a></li>
+    <li><a href="/richtzahlen/innere-medizin-hamburg/">Innere Medizin</a></li>
+    <li><a href="/richtzahlen/gastroenterologie-hamburg/">Gastroenterologie</a></li>
+    <li><a href="/richtzahlen/kardiologie-hamburg/">Kardiologie</a></li>
+  </ul>
+  <div class="after"><p>Weitere Fachgebiete folgen. CaseDeck ist ein unabhängiges Angebot und gehört nicht zur Ärztekammer Hamburg. Verbindlich ist allein die Weiterbildungsordnung.</p></div>
+</div></section>
+</main>
+<footer><div><span>© 2026 CaseDeck</span><span><a href="/">Startseite</a> · <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a></span></div></footer>
+<script src="/count.js" defer></script>
+</body>
+</html>

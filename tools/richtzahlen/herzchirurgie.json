@@ -1,0 +1,109 @@
+{
+ "wboNumber": "7.3",
+ "name": "Herzchirurgie",
+ "pages": "31–32",
+ "items": [
+  {
+   "id": "cs.cvc",
+   "section": "Gemeinsame Inhalte im Gebiet Chirurgie: Notfall- und Intensivmedizin",
+   "name": "Zentralvenöser Zugang",
+   "text": "Zentralvenöse Zugänge",
+   "goal": 20
+  },
+  {
+   "id": "cs.mcs",
+   "section": "Mechanische Herz-Kreislaufunterstützung",
+   "name": "Mechanische Kreislaufunterstützung",
+   "text": "Indikationsstellung zur Anwendung, technische Durchführung, postoperative Überwachung und Komplikationsmanagement von konventionellen und/oder perkutanen Herz-Kreislauf- und/oder Lungenunterstützungssystemen, z. B. extrakorporale Membranoxygenierung (ECMO), extracorporal Life Support System (ECLS), intraaortale Ballonpumpengegenpulsation (IABP)",
+   "goal": 20
+  },
+  {
+   "id": "cs.ecc_monitoring",
+   "section": "Mechanische Herz-Kreislaufunterstützung",
+   "name": "Überwachung extrakorporale Zirkulation",
+   "text": "Intra- und postoperative Überwachung der extrakorporalen Zirkulation",
+   "goal": 50
+  },
+  {
+   "id": "cs.thoracic_sono",
+   "section": "Diagnostische Verfahren",
+   "name": "Sonographie Thorax & thorakale Gefäße",
+   "text": "Sonographie der Thoraxorgane und der thorakalen Gefäße einschließlich Doppler- und Duplexuntersuchungen",
+   "goal": 200
+  },
+  {
+   "id": "cs.on_pump",
+   "section": "Therapeutische Verfahren",
+   "name": "Eingriff mit Herz-Lungen-Maschine",
+   "text": "Operative Eingriffe mit Hilfe oder in Bereitschaft der extrakorporalen Zirkulation",
+   "goal": 100,
+   "parts": [
+    {
+     "id": "cs.on_pump.coronary",
+     "section": "Therapeutische Verfahren",
+     "name": "Koronargefäße",
+     "text": "davon an Koronargefäßen",
+     "goal": 40
+    },
+    {
+     "id": "cs.on_pump.valves",
+     "section": "Therapeutische Verfahren",
+     "name": "Herzklappen",
+     "text": "davon an Herzklappen, konventionell und/oder kathetergestützt",
+     "goal": 25
+    }
+   ]
+  },
+  {
+   "id": "cs.first_assist",
+   "section": "Therapeutische Verfahren",
+   "name": "Erste Assistenz: komplexe Operation",
+   "text": "Erste Assistenz bei komplexen fachspezifischen Operationen, z. B. Kombinationseingriffe und Re-Operationen",
+   "goal": 20
+  },
+  {
+   "id": "cs.off_pump",
+   "section": "Therapeutische Verfahren",
+   "name": "Eingriff ohne Herz-Lungen-Maschine",
+   "text": "Operative Eingriffe ohne Einsatz der extrakorporalen Zirkulation",
+   "goal": 170,
+   "parts": [
+    {
+     "id": "cs.off_pump.temp_pacing",
+     "section": "Therapeutische Verfahren",
+     "name": "Passagere Schrittmachersonde",
+     "text": "davon Anlage von passageren Schrittmachersonden",
+     "goal": 25
+    },
+    {
+     "id": "cs.off_pump.devices",
+     "section": "Therapeutische Verfahren",
+     "name": "Kardiales elektronisches Gerät",
+     "text": "davon Implantation von kardialen elektronischen Geräten",
+     "goal": 25
+    },
+    {
+     "id": "cs.off_pump.thoracotomy",
+     "section": "Therapeutische Verfahren",
+     "name": "Thorakotomie & Exploration",
+     "text": "davon Thorakotomie und Exploration des Situs, z. B. bei Thoraxstabilisierung, Fremdkörperexstirpation, Thoraxverletzungen, Implantatentfernung",
+     "goal": 35
+    },
+    {
+     "id": "cs.off_pump.lung",
+     "section": "Therapeutische Verfahren",
+     "name": "Lunge & Mediastinum",
+     "text": "davon Operationen an der Lunge und am angrenzenden Mediastinum in Zusammenhang mit herzchirurgischen Eingriffen",
+     "goal": 10
+    },
+    {
+     "id": "cs.off_pump.peripheral",
+     "section": "Therapeutische Verfahren",
+     "name": "Periphere Gefäße",
+     "text": "davon Operationen an peripheren Gefäßen in Zusammenhang mit herzchirurgischen Eingriffen, z. B. Rekonstruktionen peripherer Gefäße nach Einsatz von Kreislaufassistenzsystemen und/oder der extrakorporalen Zirkulation, Entnahme von Bypassconduits, Thrombektomien",
+     "goal": 50
+    }
+   ]
+  }
+ ]
+}

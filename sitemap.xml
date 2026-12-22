@@ -1,5 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://casedeck.eu/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/</loc></url>
   <url><loc>https://casedeck.eu/richtzahlen/allgemeinchirurgie-hamburg/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/viszeralchirurgie-hamburg/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/orthopaedie-unfallchirurgie-hamburg/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/herzchirurgie-hamburg/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/anaesthesiologie-hamburg/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/innere-medizin-hamburg/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/gastroenterologie-hamburg/</loc></url>
+  <url><loc>https://casedeck.eu/richtzahlen/kardiologie-hamburg/</loc></url>
 </urlset>

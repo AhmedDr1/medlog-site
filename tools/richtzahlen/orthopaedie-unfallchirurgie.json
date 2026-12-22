@@ -1,0 +1,282 @@
+{
+ "wboNumber": "7.5",
+ "name": "Orthopädie und Unfallchirurgie",
+ "pages": "36–38",
+ "items": [
+  {
+   "id": "ot.cvc",
+   "section": "Gemeinsame Inhalte im Gebiet Chirurgie: Notfall- und Intensivmedizin",
+   "name": "Zentralvenöser Zugang",
+   "text": "Zentralvenöse Zugänge",
+   "goal": 20
+  },
+  {
+   "id": "ot.expert_reports",
+   "section": "Übergreifende Inhalte",
+   "name": "Gutachten",
+   "text": "Wissenschaftlich begründete Gutachtenerstellung",
+   "goal": 10
+  },
+  {
+   "id": "ot.ultrasound",
+   "section": "Diagnostische Verfahren",
+   "name": "Ultraschalluntersuchung",
+   "text": "Durchführung und Befunderstellung von Ultraschalluntersuchungen",
+   "goal": 300,
+   "parts": [
+    {
+     "id": "ot.ultrasound.efast",
+     "section": "Diagnostische Verfahren",
+     "name": "Notfallsonographie (eFAST)",
+     "text": "davon Notfallsonographien (eFAST)",
+     "goal": 50
+    },
+    {
+     "id": "ot.ultrasound.msk",
+     "section": "Diagnostische Verfahren",
+     "name": "Bewegungsapparat / Gelenke",
+     "text": "davon am Bewegungsapparat einschließlich Arthrosonographien",
+     "goal": 50
+    }
+   ]
+  },
+  {
+   "id": "ot.densitometry",
+   "section": "Diagnostische Verfahren",
+   "name": "Osteodensitometrie",
+   "text": "Indikation, Durchführung und Befunderstellung der Osteodensitometrie",
+   "goal": 50
+  },
+  {
+   "id": "ot.conservative",
+   "section": "Konservative Therapiemaßnahmen",
+   "name": "Konservative Therapie",
+   "text": "Konservative Therapie einschließlich schmerztherapeutischer Maßnahmen",
+   "goal": null,
+   "parts": [
+    {
+     "id": "ot.conservative.degenerative",
+     "section": "Konservative Therapiemaßnahmen",
+     "name": "Degenerative Erkrankung",
+     "text": "davon bei degenerativen Erkrankungen",
+     "goal": 100
+    },
+    {
+     "id": "ot.conservative.deformity",
+     "section": "Konservative Therapiemaßnahmen",
+     "name": "Deformität",
+     "text": "davon bei angeborenen und erworbenen Deformitäten im Kindes- und Erwachsenenalter",
+     "goal": 100
+    },
+    {
+     "id": "ot.conservative.injury",
+     "section": "Konservative Therapiemaßnahmen",
+     "name": "Luxation, Fraktur, Distorsion",
+     "text": "davon bei Luxationen, Frakturen, Distorsionen",
+     "goal": 200
+    }
+   ]
+  },
+  {
+   "id": "ot.injections",
+   "section": "Konservative Therapiemaßnahmen",
+   "name": "Injektion / Punktion",
+   "text": "Injektionen und Punktionen an Stütz- und Bewegungsorganen auch radiologisch/sonographisch gestützt",
+   "goal": 75,
+   "parts": [
+    {
+     "id": "ot.injections.spine",
+     "section": "Konservative Therapiemaßnahmen",
+     "name": "Wirbelsäule",
+     "text": "davon an der Wirbelsäule",
+     "goal": 50
+    }
+   ]
+  },
+  {
+   "id": "ot.hand",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Hand und des Unterarms",
+   "name": "Erstversorgung Hand & Unterarm",
+   "text": "Erstversorgung von Verletzungen, Erkrankungen und Funktionsstörungen der Hand und des Unterarms",
+   "goal": 20
+  },
+  {
+   "id": "ot.polytrauma_iss16",
+   "section": "Polytraumamanagement",
+   "name": "Polytrauma (ISS ≥ 16)",
+   "text": "Diagnostik, Therapie und interdisziplinäres Management für Schwer- und Mehrfachverletzte, davon mit einem Injury Severity Score (ISS) von mindestens 16 Punkten",
+   "goal": 10
+  },
+  {
+   "id": "ot.soft_tissue",
+   "section": "Operative Verfahren",
+   "name": "Weichteileingriff",
+   "text": "Weichteileingriffe, insbesondere an Sehnen, Bändern, Muskeln, Haut, Weichteiltumoren, Nerven, Synovialis",
+   "goal": 50,
+   "parts": [
+    {
+     "id": "ot.soft_tissue.nerve",
+     "section": "Operative Verfahren",
+     "name": "Nervenfreilegung / Neurolyse",
+     "text": "davon Nervenfreilegungen und Neurolysen",
+     "goal": 10
+    },
+    {
+     "id": "ot.soft_tissue.vascular",
+     "section": "Operative Verfahren",
+     "name": "Notfallmäßige Gefäßversorgung",
+     "text": "davon notfallmäßige Versorgung von Gefäßen",
+     "goal": 10
+    }
+   ]
+  },
+  {
+   "id": "ot.arthroscopy",
+   "section": "Operative Verfahren",
+   "name": "Therapeutische Arthroskopie",
+   "text": "Therapeutische Arthroskopien an großen Gelenken, insbesondere Knie-, Sprung- und Schultergelenk",
+   "goal": 60,
+   "parts": [
+    {
+     "id": "ot.arthroscopy.knee",
+     "section": "Operative Verfahren",
+     "name": "Knie",
+     "text": "davon Knie",
+     "goal": 20
+    },
+    {
+     "id": "ot.arthroscopy.shoulder",
+     "section": "Operative Verfahren",
+     "name": "Schulter",
+     "text": "davon Schulter",
+     "goal": 20
+    }
+   ]
+  },
+  {
+   "id": "ot.osteo_upper",
+   "section": "Operative Verfahren",
+   "name": "Osteosynthese obere Extremität",
+   "text": "Osteosynthesen bei Frakturen und Osteotomien an der oberen Extremität",
+   "goal": 60,
+   "parts": [
+    {
+     "id": "ot.osteo_upper.plate",
+     "section": "Operative Verfahren",
+     "name": "Platte",
+     "text": "davon Plattenosteosynthesen",
+     "goal": 10
+    },
+    {
+     "id": "ot.osteo_upper.nail",
+     "section": "Operative Verfahren",
+     "name": "Marknagel",
+     "text": "davon Marknagelungen",
+     "goal": 10
+    },
+    {
+     "id": "ot.osteo_upper.ex_fix",
+     "section": "Operative Verfahren",
+     "name": "Fixateur externe",
+     "text": "davon Fixateur externe",
+     "goal": 10
+    },
+    {
+     "id": "ot.osteo_upper.tension_band",
+     "section": "Operative Verfahren",
+     "name": "Zuggurtung",
+     "text": "davon Zuggurtungsosteosynthesen",
+     "goal": 5
+    }
+   ]
+  },
+  {
+   "id": "ot.osteo_lower",
+   "section": "Operative Verfahren",
+   "name": "Osteosynthese untere Extremität",
+   "text": "Osteosynthesen bei Frakturen und Osteotomien an der unteren Extremität",
+   "goal": 60,
+   "parts": [
+    {
+     "id": "ot.osteo_lower.plate",
+     "section": "Operative Verfahren",
+     "name": "Platte",
+     "text": "davon Plattenosteosynthesen",
+     "goal": 10
+    },
+    {
+     "id": "ot.osteo_lower.nail",
+     "section": "Operative Verfahren",
+     "name": "Marknagel",
+     "text": "davon Marknagelungen",
+     "goal": 10
+    },
+    {
+     "id": "ot.osteo_lower.ex_fix",
+     "section": "Operative Verfahren",
+     "name": "Fixateur externe",
+     "text": "davon Fixateur externe",
+     "goal": 10
+    },
+    {
+     "id": "ot.osteo_lower.tension_band",
+     "section": "Operative Verfahren",
+     "name": "Zuggurtung",
+     "text": "davon Zuggurtungsosteosynthesen",
+     "goal": 5
+    }
+   ]
+  },
+  {
+   "id": "ot.arthroplasty",
+   "section": "Operative Verfahren",
+   "name": "Primärendoprothese",
+   "text": "Versorgung mit Primärendoprothesen",
+   "goal": 40,
+   "parts": [
+    {
+     "id": "ot.arthroplasty.hip",
+     "section": "Operative Verfahren",
+     "name": "Hüfte",
+     "text": "davon Hüfte",
+     "goal": 20
+    },
+    {
+     "id": "ot.arthroplasty.knee",
+     "section": "Operative Verfahren",
+     "name": "Knie",
+     "text": "davon Knie",
+     "goal": 10
+    }
+   ]
+  },
+  {
+   "id": "ot.pelvis_spine",
+   "section": "Operative Verfahren",
+   "name": "Becken- / Wirbelsäuleneingriff",
+   "text": "Becken- und Wirbelsäuleneingriffe",
+   "goal": 15
+  },
+  {
+   "id": "ot.infection",
+   "section": "Operative Verfahren",
+   "name": "Infektion (Weichteil/Knochen/Gelenk)",
+   "text": "Operative Therapie bei Infektionen an Weichteilen, Knochen oder Gelenken",
+   "goal": 20
+  },
+  {
+   "id": "ot.implant_removal",
+   "section": "Operative Verfahren",
+   "name": "Implantatentfernung",
+   "text": "Implantatentfernungen",
+   "goal": 50
+  },
+  {
+   "id": "ot.first_assist",
+   "section": "Operative Verfahren",
+   "name": "Erste Assistenz: höherer Schwierigkeitsgrad",
+   "text": "Erste Assistenz bei Eingriffen höherer Schwierigkeitsgrade, z. B. bei Implantatwechsel",
+   "goal": 20
+  }
+ ]
+}

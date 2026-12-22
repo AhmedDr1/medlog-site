@@ -4,7 +4,7 @@ Landing page and waitlist for Casedeck, served by GitHub Pages. Sign-ups go to S
 
 ## Richtzahlen pages
 
-`richtzahlen/*/index.html` are built, don't edit them by hand. Run `node tools/build-richtzahlen.mjs`; the layout is in `tools/richtzahlen/template.html`, the numbers in `tools/richtzahlen/*.json` (copied from the app's catalogue, which is checked against the Ärztekammer's PDF). Add new pages to `sitemap.xml`.
+`richtzahlen/*/index.html` are built, don't edit them by hand. Run `node tools/build-richtzahlen.mjs`; the layout is in `tools/richtzahlen/template.html`, the numbers in `tools/richtzahlen/*.json` (copied from the app's catalogue, which is checked against the Ärztekammer's PDF). The list of pages is in `tools/richtzahlen/pages.mjs`; `sitemap.xml` and the overview are built too. Share images: `node tools/build-og.cjs` (needs Playwright). A new page also has to be added to `counted_pages` in the counter database.
 
 ## Visitor counter
 
