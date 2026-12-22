@@ -76,7 +76,7 @@
   const tick = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.3l3 3L12.5 5" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const bigTick = '<svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const brand = '<div class="brand"><img src="../favicon-192.png" alt="">CaseDeck</div>';
-  const foot = '<p class="foot">Link gilt einmal, 14 Tage. Keine App nötig.<br><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>';
+  const foot = '<p class="foot">Link gilt einmal, 14 Tage. Keine App nötig.<br><a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html#bestaetigung">Datenschutz</a></p>';
 
   async function call(body) {
     const res = await fetch(FN, { method: 'POST', headers: { 'Content-Type': 'application/json', apikey: KEY }, body: JSON.stringify({ token, ...body }) });
@@ -130,9 +130,10 @@
           ${data.titles.map((x) => `<button type="button" class="chip" aria-pressed="${x === title}" data-title="${esc(x)}">${esc(x)}</button>`).join('')}
         </div>
       </div>
-      <p class="err" id="err" hidden></p>
+      <p class="err" id="err" role="alert" hidden></p>
       <div class="spacer"></div>
       <button class="btn" id="go" type="button"></button>
+      <p class="foot" style="margin:0">Mit dem Absenden speichern wir Ihren Namen, Ihre Funktion, Ihre Klinik und das Datum. ${esc(data.requesterName)} sieht diese Angaben und kann sie im Portfolio weitergeben. <a href="../datenschutz.html#bestaetigung">Mehr zum Datenschutz</a></p>
       ${foot}`;
 
     const go = document.getElementById('go');
