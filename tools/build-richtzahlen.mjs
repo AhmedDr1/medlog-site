@@ -9,7 +9,7 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, 
 const fmt = (n) => n.toLocaleString('de-DE');
 
 const SOURCE = 'https://aerztekammer-hamburg.org/wp-content/uploads/2026/01/WBO_2020_final_02092020_Aenderungsatzung_01072025.pdf';
-const CHECKED = '17. Dezember 2026';
+const CHECKED = '22. Dezember 2026';
 
 const PAGES = [
   {
