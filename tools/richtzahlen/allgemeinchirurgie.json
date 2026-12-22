@@ -1,0 +1,251 @@
+{
+ "wboNumber": "7.1",
+ "name": "Allgemeinchirurgie",
+ "pages": "26–27",
+ "items": [
+  {
+   "id": "gs.cvc",
+   "section": "Gemeinsame Inhalte im Gebiet Chirurgie: Notfall- und Intensivmedizin",
+   "name": "Zentralvenöser Zugang",
+   "text": "Zentralvenöse Zugänge",
+   "goal": 20
+  },
+  {
+   "id": "gs.polytrauma",
+   "section": "Notfalleingriffe",
+   "name": "Schwer- & Mehrfachverletzung",
+   "text": "Erkennung, Diagnostik, Therapie und interdisziplinäres Management für den Schwer- und Mehrfachverletzten",
+   "goal": 10
+  },
+  {
+   "id": "gs.emergency_abdo",
+   "section": "Notfalleingriffe",
+   "name": "Notfalleingriff Bauchraum",
+   "text": "Notfalleingriffe im Bauchraum, z. B. bei Ileus, Blutung, Peritonitis, Milzruptur, Hohlorganperforationen",
+   "goal": 20
+  },
+  {
+   "id": "gs.abdo_sono",
+   "section": "Diagnostische Verfahren",
+   "name": "Sonographie Abdomen",
+   "text": "Sonographische Untersuchungen des Abdomens und Retroperitoneums",
+   "goal": 400
+  },
+  {
+   "id": "gs.uro_sono",
+   "section": "Diagnostische Verfahren",
+   "name": "Sonographie Urogenitalorgane",
+   "text": "Sonographische Untersuchungen der Urogenitalorgane",
+   "goal": 200
+  },
+  {
+   "id": "gs.efast",
+   "section": "Diagnostische Verfahren",
+   "name": "Notfallsonographie (eFAST)",
+   "text": "Notfallsonographien (eFAST)",
+   "goal": 50
+  },
+  {
+   "id": "gs.soft_tumour",
+   "section": "Weichteilverletzungen, Wunden und Verbrennungen",
+   "name": "Gutartiger Weichteiltumor",
+   "text": "Resektion gutartiger oberflächlicher und peripherer Weichteiltumore",
+   "goal": 20
+  },
+  {
+   "id": "gs.abscess",
+   "section": "Weichteilverletzungen, Wunden und Verbrennungen",
+   "name": "Hautabszess",
+   "text": "Inzision und Exzision von Hautabszessen",
+   "goal": 20
+  },
+  {
+   "id": "gs.conservative",
+   "section": "Konservative Therapiemaßnahmen",
+   "name": "Konservativ: Luxation, Fraktur, Distorsion",
+   "text": "Konservative Behandlung einschließlich schmerztherapeutischer Maßnahmen bei Luxationen, Frakturen, Distorsionen",
+   "goal": 100
+  },
+  {
+   "id": "gs.port",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Port / zentraler Verweilkatheter",
+   "text": "Implantation und Explantation von zentralvenösen Verweilkathetern, z. B. Portkatheter, Herzschrittmacher",
+   "goal": 20
+  },
+  {
+   "id": "gs.haemorrhoids",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Hämorrhoiden- / Fissur-OP",
+   "text": "Hämorrhoidenoperation einschließlich Therapie einer Fissur",
+   "goal": 20
+  },
+  {
+   "id": "gs.hernia",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Hernien",
+   "text": "Operative Therapie von Hernien, davon",
+   "goal": null,
+   "parts": [
+    {
+     "id": "gs.hernia.inguinal",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Leistenhernie",
+     "text": "Leistenhernie",
+     "goal": 40
+    },
+    {
+     "id": "gs.hernia.abdominal_wall",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Bauchwandhernie",
+     "text": "Bauchwandhernie",
+     "goal": 10
+    },
+    {
+     "id": "gs.hernia.incisional",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Narbenhernie",
+     "text": "Narbenhernie",
+     "goal": 10
+    }
+   ]
+  },
+  {
+   "id": "gs.laparotomy",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Laparotomie & Verschluss",
+   "text": "Laparotomien und deren Verschluss, auch minimal invasiv",
+   "goal": 50
+  },
+  {
+   "id": "gs.resections",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+   "name": "Resektion, Übernähung, Exstirpation",
+   "text": "Resektionen, Übernähungen, Exstirpationen, konventionelle, endoskopische und interventionelle Techniken",
+   "goal": 150,
+   "parts": [
+    {
+     "id": "gs.resections.appendix",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Appendektomie",
+     "text": "davon Appendektomie",
+     "goal": 25
+    },
+    {
+     "id": "gs.resections.chole",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Cholezystektomie",
+     "text": "davon Cholecystektomie",
+     "goal": 35
+    },
+    {
+     "id": "gs.resections.explorative",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Explorative Laparotomie / Laparoskopie",
+     "text": "davon explorative Laparotomie und/oder Laparoskopie",
+     "goal": 30
+    },
+    {
+     "id": "gs.resections.small_bowel",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Dünndarmresektion",
+     "text": "davon Dünndarmresektion",
+     "goal": 10
+    },
+    {
+     "id": "gs.resections.stoma",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Stomaanlage / -rückverlagerung",
+     "text": "davon Stomaanlage und Stomarückverlagerung",
+     "goal": 10
+    },
+    {
+     "id": "gs.resections.colon",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der viszeralen Organe und Gefäße",
+     "name": "Eingriff am Kolon",
+     "text": "davon Eingriffe am Kolon",
+     "goal": 30
+    }
+   ]
+  },
+  {
+   "id": "gs.soft_tissue",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+   "name": "Weichteileingriff",
+   "text": "Weichteileingriffe, z. B. an Sehnen, Bändern, Muskeln, Haut, Weichteiltumoren",
+   "goal": 30
+  },
+  {
+   "id": "gs.osteosynthesis",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+   "name": "Osteosynthese (Typ A/B)",
+   "text": "Osteosynthesen bei Typ A- und B-Frakturen",
+   "goal": 120,
+   "parts": [
+    {
+     "id": "gs.osteosynthesis.long_bones",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+     "name": "Langer Röhrenknochen",
+     "text": "davon an langen Röhrenknochen",
+     "goal": 10
+    },
+    {
+     "id": "gs.osteosynthesis.distal_radius",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+     "name": "Distaler Radius",
+     "text": "davon am distalen Radius",
+     "goal": 20
+    },
+    {
+     "id": "gs.osteosynthesis.ankle",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+     "name": "Oberes Sprunggelenk",
+     "text": "davon am oberen Sprunggelenk",
+     "goal": 10
+    },
+    {
+     "id": "gs.osteosynthesis.humerus",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+     "name": "Subkapitale Humerusfraktur",
+     "text": "davon bei subcapitaler Humerusfraktur",
+     "goal": 10
+    },
+    {
+     "id": "gs.osteosynthesis.elbow",
+     "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+     "name": "Ellenbogengelenk",
+     "text": "davon am Ellenbogengelenk",
+     "goal": 10
+    }
+   ]
+  },
+  {
+   "id": "gs.ex_fix",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+   "name": "Fixateur externe",
+   "text": "Fixateur externe-Anlagen",
+   "goal": 10
+  },
+  {
+   "id": "gs.hip_fracture",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+   "name": "Hüftfraktur (Duokopf / Osteosynthese)",
+   "text": "Versorgung von Frakturen an der Hüfte mit Duokopfprothesen und Osteosynthesen",
+   "goal": 30
+  },
+  {
+   "id": "gs.infection",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+   "name": "Infektion (Weichteil/Knochen/Gelenk)",
+   "text": "Operative Therapie bei Infektionen an Weichteilen, Knochen oder Gelenken",
+   "goal": 10
+  },
+  {
+   "id": "gs.implant_removal",
+   "section": "Verletzungen, Erkrankungen und Funktionsstörungen der Bewegungsorgane",
+   "name": "Implantatentfernung",
+   "text": "Implantatentfernungen",
+   "goal": 50
+  }
+ ]
+}
